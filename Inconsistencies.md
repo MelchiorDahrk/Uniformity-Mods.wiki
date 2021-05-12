@@ -332,3 +332,83 @@
 *   **Issue(s):** The cuirass does not give the ability to absorb health.
 *   **Solution(s):** [Corsair's MW Inconsistencies](https://www.nexusmods.com/morrowind/mods/45245/) adds restore health to the enchantment.
 </details>
+
+<details>
+  <summary>Slaughterfish and ataxia disease :heavy_check_mark:</summary>
+  
+   > _"Ataxia is a mild common disease affecting the victim's strength and dexterity. Symptoms include generalized pain and muscle stiffness. **It may be contracted from slaughterfish.**"_
+*   **Issue(s):** Ataxia is contracted from the Diseased Alit and Plague Bear but not slaughterfish. The Plague bear could possibly have its own unique disease.
+*   **Solution(s):** [Morrowind Advanced - BTB Edit](http://btb2.free.fr/files/morrowind_advanced.zip) (direct download) changes dialogue from "slaughterfish" to "alit" and adds ataxia to alits.
+</details>
+
+<details>
+  <summary>Skeletons, bonelords and brown rot disease :heavy_check_mark:</summary>
+  
+   > _"Brown rot is a mild common disease affecting the victim's strength and behavior. Symptoms include necrosis and sleeplessness. **It may be contracted from the bonewalker, skeleton, greater bonewalker, or bonelord.**"_
+*   **Issue(s):** Brown rot cannot be contracted from skeletons or bonelords.
+*   **Solution(s):** [Morrowind Advanced - BTB Edit](http://btb2.free.fr/files/morrowind_advanced.zip) (direct download) removes the dialogue reference to skeletons and bonelords.
+</details>
+
+<details>
+  <summary>Bonewalker, skeleton, greater bonewalker, bonelord and chills disease :heavy_check_mark:</summary>
+  
+   > _"Chills is an extremely dangerous common disease affecting the victim's mind and coordination. Symptoms include clumsiness and mental confusion. **It may be contracted from the bonewalker, skeleton, greater bonewalker, or bonelord.**"_
+*   **Issue(s):** Chills cannot be contracted from any of these sources.
+*   **Solution(s):** [Morrowind Advanced - BTB Edit](http://btb2.free.fr/files/morrowind_advanced.zip) (direct download) removes the dialogue reference to skeletons, bonewalkers, and greater bonewalkers and adds chills to bonelords.
+</details>
+
+<details>
+  <summary>Nix-hound and dampworm disease :heavy_check_mark:</summary>
+  
+   > _"Dampworm is a serious common disease affecting a victim's mobility. Symptoms include uncontrollable muscle spasms and twitching. **It may be contracted from the nix-hound.**"_
+*   **Issue(s):** Dampworm cannot be contracted from anything
+*   **Solution(s):** [Morrowind Advanced - BTB Edit](http://btb2.free.fr/files/morrowind_advanced.zip) (direct download) adds dampworm to nix-hounds.
+</details>
+
+<details>
+  <summary>Kwama and droops disease :heavy_check_mark:</summary>
+  
+   > _"Droops is a serious common disease that affects a victim's strength. Symptoms include weak and flaccid muscle tissues. **It may be contracted from all forms and stages of kwama.**"_
+*   **Issue(s):** There is no diseased version of the Kwama Forager or Kwama Warrior.
+*   **Solution(s):** [Morrowind Advanced - BTB Edit](http://btb2.free.fr/files/morrowind_advanced.zip) (direct download) changes "all" to "most" forms of kwama in the dialogue and adds droops to kwama warriors.
+</details>
+
+<details>
+  <summary>Slaughterfish and greenspore disease :heavy_check_mark:</summary>
+  
+   > _"Greenspore is a serious common disease affecting a victim's behavior. Symptoms include irritability and violent outbursts, and may include mild dementia. **It may be contracted from slaughterfish.**"_
+*   **Issue(s):** Cannot be contracted from Slaughterfish.
+*   **Solution(s):** [Morrowind Advanced - BTB Edit](http://btb2.free.fr/files/morrowind_advanced.zip) (direct download) changes dialogue from "slaughterfish" to "bull netch" and adds greenspore to bull netch.
+</details>
+
+<details>
+  <summary>Nix-hound and rattles disease :heavy_check_mark:</summary>
+  
+   > _"Rattles is a mild common diseased affecting a victim's willpower and dexterity. Symptoms include muscle spasms and listlessness. **It may be contracted from the nix-hound.**"_
+*   **Issue(s):** Rattles cannot be contracted from anything.
+*   **Solution(s):** [Morrowind Advanced - BTB Edit](http://btb2.free.fr/files/morrowind_advanced.zip) (direct download) changes dialogue from "nix-hound" to "slaughterfish" and adds rattles to small slaughterfish.
+</details>
+
+<details>
+  <summary>Guar, alit and rockjoint disease :heavy_check_mark:</summary>
+  
+   > _"Rockjoint is an acute common disease affecting a victim's manual dexterity. Symptoms include painful swelling and immobility of all joints. **It may be contracted from the domesticated guar or dusky alit.**"_
+*   **Issue(s):** Rockjoint cannot be contracted from anything.
+*   **Solution(s):** [Morrowind Advanced - BTB Edit](http://btb2.free.fr/files/morrowind_advanced.zip) (direct download) changes dialogue from "domesticated guaror dusky alit" to "wild guar" and adds rockjoint to wild guar.
+</details>
+
+<details>
+  <summary>Waste rate and rust chancre :heavy_check_mark:</summary>
+  
+   > _"Rust chancre is a mild common disease affecting a victim's mobility and behavior. Symptoms include swelling and rash, and painful muscle spasms. **It may be contracted from the waste rat.**"_
+*   **Issue(s):** Rust Chancre cannot be contracted from anything. The Waste Rat is not featured in the game.
+*   **Solution(s):** [Morrowind Advanced - BTB Edit](http://btb2.free.fr/files/morrowind_advanced.zip) (direct download) changes dialogue from "waste rat" to "skeleton" and adds rust chancre to skeletons.
+</details>
+
+<details>
+  <summary>Dreugh and wither disease :heavy_check_mark:</summary>
+  
+   > _"Wither is a mild common disease that affects a victim's strength and endurance. Symptoms include loss of energy and shortness of breath. **It may be contracted from dreugh.**"_
+*   **Issue(s):** Wither cannot be contracted from the Dreugh. But it CAN be contracted from Dreamers.
+*   **Solution(s):** [Morrowind Advanced - BTB Edit](http://btb2.free.fr/files/morrowind_advanced.zip) (direct download) adds wither to dreugh.
+</details>
