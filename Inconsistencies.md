@@ -124,3 +124,11 @@
 *   **Issue(s):** Shalk meat is not featured in game. May be referring to Scuttle, which is not dropped from the Shalk.
 *   **Solution(s):** None
 </details>
+
+<details>
+  <summary>Least kagouti :heavy_check_mark:</summary>
+  
+   > _"Yellow tick is a mild common disease affecting a victim's strength and mobility. Symptoms include dark, bruise-like swelling, sensitive to touch. It may be contracted from the **least kagouti**."_
+*   **Issue(s):** Least Kagouti are not featured in game. (implies Great Kagouti may exist...).
+*   **Solution(s):** [Morrowind Advanced - BTB Edit](http://btb2.free.fr/files/morrowind_advanced.zip) (direct download) removes "least" from this dialogue entry.
+</details>
