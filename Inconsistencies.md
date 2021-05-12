@@ -58,7 +58,7 @@ _Explicitly variant material_
 </details>
 
 <details>
-  <summary>Marshmerrow pulp ❌</summary>
+  <summary>Marshmerrow pulp :x:</summary>
   
    > _"The East Empire Company is a monopolistic mercantile enterprise chartered by the Emperor and managed by a board of directors appointed by the Emperor. The Company has sole authority to trade in certain goods, like flin, raw ebony, raw glass, and Dwemer artifacts, and it also enjoys favorable tariffs and regulations for import and export of other common and exotic goods, like kwama eggs, marshmerrow pulp, saltrice, and Telvanni bug musk."_
 *   **Issue(s):** Marshmerrow Pulp is not featured in game
