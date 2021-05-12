@@ -212,3 +212,83 @@
 *   **Issue(s):** Nolus Atrius is not in the game.
 *   **Solution(s):** Added by [THE Morrowind NPC Makeover](http://mw.modhistory.com/download-64-12453) and [TriangleTooth's Missing Characters](https://www.nexusmods.com/morrowind/mods/46234). [Clear Your Name](https://www.nexusmods.com/morrowind/mods/43786/) adds Nolus with an office to Fort Moonmoth.
 </details>
+
+<details>
+  <summary>Malur Omayn, dissident priest :heavy_check_mark:</summary>
+  
+   > _"Did you hear they stuck that Dissident Priests guy **Malur Omayn** in the Ministry of Truth? I guess the Temple Priests and Ordinators figure they can straighten him out in there. I'll bet they can."_
+*   **Issue(s):** Malur Omayn is not in the game. May be dead and disposed of already though...
+*   **Solution(s):** Added by [THE Morrowind NPC Makeover](http://mw.modhistory.com/download-64-12453) and [TriangleTooth's Missing Characters](https://www.nexusmods.com/morrowind/mods/46234).
+</details>
+
+<details>
+  <summary>Bilsa Andaram :heavy_check_mark:</summary>
+  
+   > _"**Bilsa Andaram** said she heard a group of smugglers talking about a trans-shipment point in a cave up on the coast in the West Gash. All she could catch was that it was north of Koal Cave and the Odai River, and that it was near a natural bridge of rock that arched over the water."_
+*   **Issue(s):** Bilsa Andaram is not in the game.
+*   **Solution(s):** Added by [THE Morrowind NPC Makeover](http://mw.modhistory.com/download-64-12453) and [TriangleTooth's Missing Characters](https://www.nexusmods.com/morrowind/mods/46234).
+</details>
+
+<details>
+  <summary>Narese Athrys :heavy_check_mark:</summary>
+  
+   > _"**Narese Athrys** said she ran into a rogue Telvanni base out in the middle of the ashlands. Unfortunately, when she used her Almsivi Intervention to escape, she failed to note her position. All she could say was that she was somewhere in the ashlands between Foyada Mamaea on the west and Foyada Ashur-Dan on the east, and north of Lake Nabia. That covers a lot of empty territory."_
+*   **Issue(s):** Narese Athrys is not in the game.
+*   **Solution(s):** Added by [THE Morrowind NPC Makeover](http://mw.modhistory.com/download-64-12453) and [TriangleTooth's Missing Characters](https://www.nexusmods.com/morrowind/mods/46234).
+</details>
+
+<details>
+  <summary>Madayna Sarendas :heavy_check_mark:</summary>
+  
+   > _"Madayna Sarendas tells me Kirginia had the shipmaster drop her and her mates off in the middle of nowhere, on the beach north of Rotheran on Sheogorad. So she doesn't realize this looks odd? How many times has Kirginia done hard time for smuggling? She may not be smart, but she certainly is persistent."_
+*   **Issue(s):** Madayna Sarendas is not in the game.
+*   **Solution(s):** Added by [THE Morrowind NPC Makeover](http://mw.modhistory.com/download-64-12453) and [TriangleTooth's Missing Characters](https://www.nexusmods.com/morrowind/mods/46234).
+</details>
+
+<details>
+  <summary>Baram :heavy_check_mark:</summary>
+  
+   > _"You know what I heard about Baram? The other day he woke up in the Temple, but couldn't remember how he got there or why he went there. He made a big joke of it, saying he must have tied one on last night, and forgot all about it."_
+*   **Issue(s):** Baram is not in the game.
+*   **Solution(s):** Added by [THE Morrowind NPC Makeover](http://mw.modhistory.com/download-64-12453) and [TriangleTooth's Missing Characters](https://www.nexusmods.com/morrowind/mods/46234).
+</details>
+
+<details>
+  <summary>Naryn :heavy_check_mark:</summary>
+  
+   > _"A guard found Naryn walking around in his nightshirt near the fort. He said he didn't remember how he got there. Sounds to me like he's getting old before his time."_
+*   **Issue(s):** Naryn is not in the game.
+*   **Solution(s):** Added by [THE Morrowind NPC Makeover](http://mw.modhistory.com/download-64-12453) and [TriangleTooth's Missing Characters](https://www.nexusmods.com/morrowind/mods/46234).
+</details>
+
+<details>
+  <summary>Avus :heavy_check_mark:</summary>
+  
+   > _"You won't believe what old Avus said yesterday. 'I could live in a nutshell and be consumed with infinite space were it not that I have bad dreams.' What the hell is he talking about?"_
+*   **Issue(s):** There is an Avus in the game, but he is located at the Dren Plantation, no where near enough Balmora for rumor-tellers to be so familiar with him.
+*   **Solution(s):** Added by [THE Morrowind NPC Makeover](http://mw.modhistory.com/download-64-12453) and [TriangleTooth's Missing Characters](https://www.nexusmods.com/morrowind/mods/46234).
+</details>
+
+<details>
+  <summary>Red flowering bittergreen plant :x:</summary>
+  
+   > _"Bittergreen is a **red flowering plant** with modest magical properties. **It grows in the Red Mountain region.**"_
+*   **Issue(s):** Bittergreen is not a red plant and/or does not have red flowers. It can also be found in the West Gash and Ashlands regions. It is possible that we see the out of season Bittergreen plant in game (no flowers yet).
+*   **Solution(s):** None
+</details>
+
+<details>
+  <summary>Corprus from corprusarium :x:</summary>
+  
+   > _"Really? Is that what you had in mind? Don't let me discourage you. **But you do know that you are almost certain to get corprus disease if you enter the Corprusarium?** And I hope you understand how frightfully dangerous our inmates can be? And we do have guards, you know. Quite good ones. You're free to try, of course. But I don't advise it."_
+*   **Issue(s):** The only fully implemented method of contracting corprus is through Dagoth Gares during the main quest. If the player contracts the spell version of the disease it breaks the main quest and is non-functional anyway. And you cannot catch corprus from most logical sources of the disease like Corprus beasts.
+*   **Solution(s):** None
+</details>
+
+<details>
+  <summary>Sadrith Mora hospitality papers :x:</summary>
+  
+   > _"**According to the Collective Articles of the Council of the Great House Telvanni, out-house and outlander guests in Sadrith Mora may not travel in town or speak to or conduct business with citizens, tradesmen, or publicans unless they have Hospitality Papers. Hospitality Papers may be obtained from the Prefect of Hospitality, Angaredhel, at the Gateway Inn for 25 gold.**"_
+*   **Issue(s):** None of this is implemented in game.
+*   **Solution(s):** [Hospitality Papers](http://mw.modhistory.com/download-90-6206) requires the player to have papers to receive any services in Sadrith Mora. [Sadrith Mora Closed City](http://morrowind.nexusmods.com/mods/8359) does much the same but makes some other changes to make the new requirement work more fluidly.
+</details>
