@@ -468,3 +468,51 @@
 *   **Issue(s):** There are no saltrice plantations in northern Vvardenfell.
 *   **Solution(s):** None
 </details>
+
+<details>
+  <summary>Odai river suspension bridge :x:</summary>
+  
+   > _"Eydis Fire-Eye tells me that the eggmine is located a short distance southwest of Balmora, in the bluffs west of the Odai River. The old suspension bridge across the Odai is just southeast of the mine entrance. I'm to follow the river south of Balmora **until I see the bridge overhead.**"_
+*   **Issue(s):** These directions are incorrect. If the suspension bridge is above your head, you've gone too far (maybe it means "up ahead"?).
+*   **Solution(s):** None
+</details>
+
+<details>
+  <summary>The Madstone of the Ahemmusa :heavy_check_mark:</summary>
+  
+   > _"The Madstone of the Ahemmusa is a protection against the spells of witch-warriors. When you use it, and touch your enemy, it causes the voices of the ancestors to cry out in his head, confusing him, and fuddling his witcheries. I warn you, though; **when you use the Madstone, the ancestors also cry out in your ears, so you, too, are made mad by their wailing.** It is the Madstone. Perhaps it will not please a wizard, but it may greatly please a warrior."_
+*   **Issue(s):** The Madstone of the Ahemmusa item only affects the target, not the player.
+*   **Solution(s):** [The Madstone](https://www.nexusmods.com/morrowind/mods/47653) makes the enchantment target the player and plays the "spirit whispers" sound only when it is used. [Accurate Madstone](/https://www.nexusmods.com/morrowind/mods/46397) only makes the enchantment target the player as well. [Muttering Madstone](http://mw.modhistory.com/forum/viewtopic.php?f=141&t=6871) only plays the "spirit whispers" sound while the amulet is equipped.
+</details>
+
+<details>
+  <summary>Edd Theman, mages guild member :x:</summary>
+  
+   > _"Edd Theman, also 'Fast Eddie', also 'Eddie the Rat', is a rare commodity, a former Telvanni wizard who has **gone Imperial and joined the Mages Guild**. A colorful but unreliable character, but he is an invaluable source of inside information on Great House Telvanni. He has a small house here in Balmora."_
+*   **Issue(s):** Edd Theman is not a member of the Mages Guild or affiliated with them in the game.
+*   **Solution(s):** None
+</details>
+
+<details>
+  <summary>Ruby deposits :x:</summary>
+  
+   > _"Rubies are transparent red gems that appear occasionally on the surface and more often **in subterranean deposits on Vvardenfell.**"_
+*   **Issue(s):** There are no ruby deposits on Vvardenfell.
+*   **Solution(s):** None
+</details>
+
+<details>
+  <summary>Dubdilla location :x:</summary>
+  
+   > _"So, you do not enjoy the blood hunger, little leech? Do you miss the warmth of the sun? I can obtain the cure for you, but you will help me first. You will find my daughter, Molag Grunda, in the **dungeon Dubdilla below Mt. Assarnibibi**. There she hides with her consort, the lowly atronach Nomeg Gwai. She believes hiding in a sorcerer's cave will shield her from my eyes. Foolish girl!"_
+*   **Issue(s):** Contrary to Molag Bal's description, Dubdilla is found in the Grazelands south of Tel Vos.
+*   **Solution(s):** [Half11's Dubdilla Location Fix](https://www.nexusmods.com/morrowind/mods/46720) moves the cave's entrance below Mount Assarnibibi to align with Molag Bal's spoken dialogue.
+</details>
+
+<details>
+  <summary>Tel Fyr location :x:</summary>
+  
+   > _"Permanent settlements in the Grazelands include Vos village and the towers of Tel Vos and **Tel Fyr**."_
+*   **Issue(s):** Tel Fyr is not in the Grazelands
+*   **Solution(s):** None
+</details>
