@@ -166,7 +166,7 @@
 </details>
 
 <details>
-  <summary>Kreshweed fiber locations :heavy_check_mark:</summary>
+  <summary>Marshmerrow locations :heavy_check_mark:</summary>
   
    > _"The sweet pulp of marshmerrow reeds is a delectable foodstuff, and when eaten fresh or prepared, it has modest healing properties. Marshmerrow is an important cash crop of **the farms and plantations of the Ascadian Isles, but it also grows wild in the Grazelands and on Azura's Coast.**"_
 *   **Issue(s):** Marshmerrow locations are not consistent with this description.
