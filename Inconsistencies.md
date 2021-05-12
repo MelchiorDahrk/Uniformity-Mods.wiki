@@ -40,3 +40,11 @@ _Explicitly variant material_
 *   **Issue(s):** The lighthouse in Seyda Neen is said to be called the Grand Pharos - this name is not used for the cell name. Coastguard Cutters are said to be docked here, but none are.
 *   **Solution(s):** None
 </details>
+
+<details>
+  <summary>Guar meat :heavy_check_mark:</summary>
+  
+   > _"The most popular sources of protein are kwama eggs and the **meat of the domesticated guar**. The most popular beverages are mazte (a local beer brewed from fermented saltrice) and sujamma (a potent, bitter liquor)."_
+*   **Issue(s):** Guar meat is unavailable in-game.
+*   **Solution(s):** Added by [OAAB Integrations](https://www.nexusmods.com/morrowind/mods/49045), [Creatures XI](http://morrowind.nexusmods.com/mods/30563), [Guar Meat](http://mw.modhistory.com/download-44-7216), [Complete Morrowind](http://mw.modhistory.com/download-37-2912), [Morrowind Rebirth](http://www.moddb.com/mods/morrowind-rebirth), [Morrowind Crafting](http://mw.modhistory.com/download-53-10477)
+</details>
