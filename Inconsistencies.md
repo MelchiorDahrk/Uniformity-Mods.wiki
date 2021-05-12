@@ -116,3 +116,11 @@
 *   **Issue(s):** Trees grow on Vvardenfell. And there are no Corkbulb trees.
 *   **Solution(s):** [Days of Fire](https://www.nexusmods.com/morrowind/mods/48915) adds does a lot more than just this, but it does add corkbulb trees.
 </details>
+
+<details>
+  <summary>Corkbulb trees :x:</summary>
+  
+   > _"The two most common herd animals of the Ashlanders are the guar and the shalk. The guar is a large biped, trained as a beast of burden, and raised for meat and hides. Wild guard are encountered in the wilderness; they're usually quite peaceful. The **shalk is a large, unaggressive beetle, raised for meat and resin from its shells**."_
+*   **Issue(s):** Shalk meat is not featured in game. May be referring to Scuttle, which is not dropped from the Shalk.
+*   **Solution(s):** None
+</details>
