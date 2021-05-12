@@ -286,9 +286,17 @@
 </details>
 
 <details>
-  <summary>Sadrith Mora hospitality papers :x:</summary>
+  <summary>Sadrith Mora hospitality papers :heavy_check_mark:</summary>
   
    > _"**According to the Collective Articles of the Council of the Great House Telvanni, out-house and outlander guests in Sadrith Mora may not travel in town or speak to or conduct business with citizens, tradesmen, or publicans unless they have Hospitality Papers. Hospitality Papers may be obtained from the Prefect of Hospitality, Angaredhel, at the Gateway Inn for 25 gold.**"_
 *   **Issue(s):** None of this is implemented in game.
 *   **Solution(s):** [Hospitality Papers](http://mw.modhistory.com/download-90-6206) requires the player to have papers to receive any services in Sadrith Mora. [Sadrith Mora Closed City](http://morrowind.nexusmods.com/mods/8359) does much the same but makes some other changes to make the new requirement work more fluidly.
+</details>
+
+<details>
+  <summary>Encumbering armor and weapons affect spellcasting :heavy_check_mark:</summary>
+  
+   > _"The unarmored discipline is the skill of avoiding or reducing injury during combat by evading, deflecting, or absorbing blows. This discipline is traditionally associated with the mystical martial arts disciplines of the Khajiit, but has been adapted in the West for use by **mages whose spellcasting is adversely affected by encumbering armor and weapons**."_
+*   **Issue(s):** Wearing armor appears to have a negative impact on spell-casting, but this is not addressed in game (aside from the increase in fatigue loss penalty for encumbrance).
+*   **Solution(s):** [Mastering Magicka BETA](https://www.nexusmods.com/morrowind/mods/42269) adds this feature.
 </details>
