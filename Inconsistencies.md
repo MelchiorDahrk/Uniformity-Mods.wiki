@@ -188,3 +188,27 @@
 *   **Issue(s):** The door is visible at all times, but it can only be opened at Dawn and Dusk. To be consistent, the door would have to be unseen (Gates of Moria style) at any other time.
 *   **Solution(s):** [The Dream is the Door](https://www.nexusmods.com/morrowind/mods/47423/) by Melchior Dahrk
 </details>
+
+<details>
+  <summary>Iron warhammer with balancing spike :heavy_check_mark:</summary>
+  
+   > _"Heavy two-handed hammers were developed in the West to counter the defensive protection of the heavily armored Western knight. The **iron warhammer has a single head with a balancing spike** to penetrate plate armor. The steel warhammer, on the other hand, has two heavy heads, and is designed to batter or knock down an armored opponent."_
+*   **Issue(s):** The iron warhammer does not have a balancing spike.
+*   **Solution(s):** [Iron Warhammer with balancing spike](http://www.nexusmods.com/morrowind/mods/43576/) by Reizeron
+</details>
+
+<details>
+  <summary>Ash Poets :heavy_check_mark:</summary>
+  
+   > _"Forgive the rude welcome, but until you have declared for us, we must treat you as our enemy. The Sleepers and Dreamers are newly come to Lord Dagoth, and not yet blessed with his power. But the Children of His Flesh, they are deep in the heart of his mysteries. Their bodies swell to contain his glory, and to yield the rich sacraments of our Lord's feasts. And we are the least of his servants, for **Ash Poets**, Ascended Sleepers, and Ash Vampires stand high above us in the Lord's bountiful grace."_
+*   **Issue(s):** There are no Ash Poets in the game. May be a twisted mocking of Vivec, with 4-arms (Mephala). Or may just be a specialized ash ghoul.
+*   **Solution(s):** Added by [Creatures XI](http://morrowind.nexusmods.com/mods/30563)
+</details>
+
+<details>
+  <summary>Nolus Atrius, magistrate :heavy_check_mark:</summary>
+  
+   > _"I hear that the Balmora magistrate, **Nolus Atrius**, is on the take. But he has important friends who can protect him. The Legion Champion, Larrius Varro, over at Fort Moonmoth, has sworn an oath to stop corruption. But it's not clear how he can deal with the situation."_
+*   **Issue(s):** Nolus Atrius is not in the game.
+*   **Solution(s):** Added by [THE Morrowind NPC Makeover](http://mw.modhistory.com/download-64-12453) and [TriangleTooth's Missing Characters](https://www.nexusmods.com/morrowind/mods/46234). [Clear Your Name](https://www.nexusmods.com/morrowind/mods/43786/) adds Nolus with an office to Fort Moonmoth.
+</details>
