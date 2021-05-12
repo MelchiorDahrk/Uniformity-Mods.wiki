@@ -1,5 +1,5 @@
-# Inconsistencies
 _Explicitly variant material_
+
 
 <details>
   <summary>Guar and Shalk herds</summary>
