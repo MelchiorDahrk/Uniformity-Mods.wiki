@@ -316,3 +316,19 @@
 *   **Issue(s):** The Warlock's Ring does not restore health when cast.
 *   **Solution(s):** [Corsair's MW Inconsistencies](https://www.nexusmods.com/morrowind/mods/45245/) adds restore health to the enchantment.
 </details>
+
+<details>
+  <summary>Dragonbone Cuirass :heavy_check_mark:</summary>
+  
+   > _Tamrielic Lore, regarding the Dragonbone Mail: "The properties of the Cuirass allow the wearer to be resist fire, **and to damage an enemy with a blast of fire.**"_
+*   **Issue(s):** The Dragonbone Cuirass does not have this ability. Possible fixes include scripting the armor to add a spell to the player's inventory or replacing the resist fire with a fire shield to inflict fire damage on attackers.
+*   **Solution(s):** [Corsair's MW Inconsistencies](https://www.nexusmods.com/morrowind/mods/45245/) adds restore health to the enchantment.
+</details>
+
+<details>
+  <summary>Lord's Mail :heavy_check_mark:</summary>
+  
+   > _Tamrielic Lore, regarding the Lord's Mail: "Sometimes called the Armor of Morihaus or the gift of Kynareth, this is an ancient cuirass of unsurpassable quality. **It grants the wearer power to absorb health**, resist the effects of spells, and cure oneself of poison when used. It is said that whenever Kynareth deigns the wearer unworthy, the Lord's Mail will be taken away and hidden for the next chosen one._
+*   **Issue(s):** The cuirass does not give the ability to absorb health.
+*   **Solution(s):** [Corsair's MW Inconsistencies](https://www.nexusmods.com/morrowind/mods/45245/) adds restore health to the enchantment.
+</details>
