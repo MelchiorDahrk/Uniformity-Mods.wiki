@@ -180,3 +180,11 @@
 *   **Issue(s):** Bloatspores are said to grow in dark, damp and produce bloat, but there are none placed in game (though there is a mesh for them on the disc).
 *   **Solution(s):** [Herbalism for Purists](http://mw.modhistory.com/download-15-9321), [Graphic Herbalism](https://www.nexusmods.com/morrowind/mods/46599) and [Bloated Morrowind](http://mw.modhistory.com/download-90-7817) add bloatspores to the game and [Uvirith's Legacy](https://stuporstar.sarahdimento.com/) adds a Bloat Mine. The mesh is fixed by Gez in [this mod](http://mw.modhistory.com/download-13-5559).
 </details>
+
+<details>
+  <summary>Cavern of the Incarnate door :heavy_check_mark:</summary>
+  
+   > _"Nibani Maesa says that, if the star is the key -- Azura's Star -- then **the door may be seen only at dawn and dusk**, when Azura's Star is in the sky. Then the star would be the 'key' that opens the door."_
+*   **Issue(s):** The door is visible at all times, but it can only be opened at Dawn and Dusk. To be consistent, the door would have to be unseen (Gates of Moria style) at any other time.
+*   **Solution(s):** [The Dream is the Door](https://www.nexusmods.com/morrowind/mods/47423/) by Melchior Dahrk
+</details>
