@@ -64,3 +64,11 @@ _Explicitly variant material_
 *   **Issue(s):** Marshmerrow Pulp is not featured in game
 *   **Solution(s):** None
 </details>
+
+<details>
+  <summary>Guardian Ancestors, Wraiths, Dwarven Guardians, and Dwarven Wraiths :large_orange_diamond:</summary>
+  
+   > _"Undead creatures encountered on Vvardenfell include ghosts like the ancestor ghost, **guardian ancestor, wraith,** dwarven ghost, **dwarven guardian, and dwarven wraith**. A fleshy revenant is called a bonewalker, and includes the bonewalker and the greater bonewalker. Fleshless revenants include skeletons, skeleton archers, skeleton warriors, skeleton champions, and bonelords. Vampires, profane undead creatures, have been hunted almost to extinction."_
+*   **Issue(s):** Guardian Ancestors, Wraiths, Dwarven Guardians, and Dwarven Wraiths are not featured in game.
+*   **Solution(s):** None
+</details>
