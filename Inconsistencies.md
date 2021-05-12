@@ -76,3 +76,11 @@
 *   **Issue(s):** Guardian Ancestors, Wraiths, Dwarven Guardians, and Dwarven Wraiths are not featured in game.
 *   **Solution(s):** Wraiths were added by [The Undead](https://www.nexusmods.com/morrowind/mods/43030) and [Morrowind Comes Alive](https://www.nexusmods.com/morrowind/mods/6006)
 </details>
+
+<details>
+  <summary>Frost centurion :x:</summary>
+  
+   > _"The **frost centurion** is an enchanted animated artifact of Dwemer creation. Constructed in the form of an armored warrior, they are aggressive and dangerous. Scrap metal collected from Dwemer artifacts is rare and precious, and prized both by collectors of antiquities and students of metals and enchantments."_
+*   **Issue(s):** Frost Centurions are not featured in game (but we DID get a Shock centurion...)
+*   **Solution(s):** None
+</details>
