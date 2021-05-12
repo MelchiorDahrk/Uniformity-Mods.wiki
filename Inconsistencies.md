@@ -422,7 +422,7 @@
 </details>
 
 <details>
-  <summary>Nix-hound purple feeding spikes and rogue nix-hound :heavy_check_mark:</summary>
+  <summary>Nix-hound purple feeding spikes and rogue nix-hound :large_orange_diamond:</summary>
   
    > _"Two smaller but dangerous predators of Vvardenfell are the nix-hound and the rat. Cave rats are found everywhere, often in close proximities to their slightly larger relative, the cave rat and the rust rat. The nix-hound is a rangy quadruped **with long, purple feeding spikes**. Its cousin, the **rogue nix-hound**, is larger and much more dangerous."_
 *   **Issue(s):** The nix-hound has green feeding spikes. The rogue nix-hound is not featured in game.
