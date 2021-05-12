@@ -10,7 +10,7 @@ _Explicitly variant material_
 </details>
 
 <details>
-  <summary>Excise cutters>
+  <summary>Excise cutters</summary>
   
    > _"Also called 'the Smuggler's Coast', the region's secluded coves and islands provide refuge for criminal trade, and the frequent rain and fog hides small boats from **Excise cutters.**"_
 *   **Issue(s):** There are no Excise Cutters in the game
