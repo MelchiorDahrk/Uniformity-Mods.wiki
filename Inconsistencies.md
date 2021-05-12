@@ -104,7 +104,15 @@
 <details>
   <summary>King Mudcrabs, Mudcrab Titans, Blind Slaughterfish, Electric Slaughterfish, and Dreugh Man o'Wars :heavy_check_mark:</summary>
   
-   > _"Three creatures are commonly encountered in Vvardenfell's coastal and water environments. The mudcrab, and its larger cousins the king mudcrab and mudcrab titan, are large but unaggressive. Slaughterfish are small but very aggressive, and the larger varieties, the blind slaughterfish and the electric slaughterfish, are quite dangerous. But the most dangerous water creature is the large and powerful dreugh and the dreugh man o'war."_
+   > _"Three creatures are commonly encountered in Vvardenfell's coastal and water environments. The mudcrab, and its larger cousins the **king mudcrab and mudcrab titan**, are large but unaggressive. Slaughterfish are small but very aggressive, and the larger varieties, the **blind slaughterfish and the electric slaughterfish**, are quite dangerous. But the most dangerous water creature is the large and powerful dreugh and the **dreugh man o'war**."_
 *   **Issue(s):** King Mudcrabs, Mudcrab Titans, Blind Slaughterfish, Electric Slaughterfish, and Dreugh Man o'Wars are not featured in the game.
 *   **Solution(s):** [R-Zero's Creatorium Part 1 - Water and Shores](http://www.nexusmods.com/morrowind/mods/43496/) adds King Mudcrab, Mudcrab Titan, Blind Slaughterfish, Electric Slaughterfish, Dreugh Man O' War, and Land Dreugh. Blind and Electric Slaughterfish are added by [Under Red Mountain](http://mw.modhistory.com/download-99-7129); Elder Mudcrabs are added by [Morrowind Advanced](http://mw.modhistory.com/download-13-1693) (not quite the same, but pretty close, and the mod is made by a developer...); Electric Slaughterfish are added by [Electric Slaughterfish](http://morrowind.nexusmods.com/mods/42306/)
+</details>
+
+<details>
+  <summary>Corkbulb trees :heavy_check_mark:</summary>
+  
+   > _"**Corkbulb trees** are grown for their tough, fibrous roots which have modest magical properties. On Vvardenfell corkbulb root is used in place of wood, since trees won't grow in this harsh environment. Corkbulb grows best in the Ascadian Isles."_
+*   **Issue(s):** Trees grow on Vvardenfell. And there are no Corkbulb trees.
+*   **Solution(s):** [Days of Fire](https://www.nexusmods.com/morrowind/mods/48915) adds does a lot more than just this, but it does add corkbulb trees.
 </details>
