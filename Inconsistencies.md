@@ -84,3 +84,11 @@
 *   **Issue(s):** Frost Centurions are not featured in game (but we DID get a Shock centurion...)
 *   **Solution(s):** None
 </details>
+
+<details>
+  <summary>Winged Twilights with daedra hearts :heavy_check_mark:</summary>
+  
+   > _"The winged twilight are the female-formed Daedric messengers of the Daedra Lord Azura. **Daedra hearts have modest magical properties.**"_
+*   **Issue(s):** Winged Twilights do not drop Daedra Hearts
+*   **Solution(s):** [Twilight Heart Drops](http://www.nexusmods.com/morrowind/mods/43223/) makes Winged Twilights have a chance to drop Daedra Hearts
+</details>
