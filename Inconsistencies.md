@@ -32,3 +32,11 @@ _Explicitly variant material_
 *   **Issue(s):** Ald Redaynia is said to have the ruin and a fishing village, there is only the ruined Wizard Tower in game.
 *   **Solution(s):** [Ald Redaynia Extended](http://mw.modhistory.com/download-87-6143), [Redaynia Restored](https://www.nexusmods.com/morrowind/mods/47646), and [Redaynia Village](https://www.nexusmods.com/morrowind/mods/17935) add a settlement to the site of Ald Redaynia
 </details>
+
+<details>
+  <summary>Seyda Neen Grand Pharos lighthouse</summary>
+  
+   > _"**The piercing light of the Grand Pharos** at the mouth of the harbor of the port village of Seyda Neen is a beacon to mariners throughout the Inner Sea. Most visitors from the Empire make landfall at the port of Seyda Neen, where they are processed by the Imperial Census and Excise Commission agents of the Coastguard station. The Coastguard cutters docked here control smuggling and piracy on the Inner Sea."_
+*   **Issue(s):** The lighthouse in Seyda Neen is said to be called the Grand Pharos - this name is not used for the cell name. Coastguard Cutters are said to be docked here, but none are.
+*   **Solution(s):** None
+</details>
