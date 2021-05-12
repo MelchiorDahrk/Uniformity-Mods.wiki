@@ -172,3 +172,11 @@
 *   **Issue(s):** Marshmerrow locations are not consistent with this description.
 *   **Solution(s):** [MR Ingredients Dialogue](http://mw.modhistory.com/download-30-15226) changes ingredient descriptions to fix location inconsistencies.
 </details>
+
+<details>
+  <summary>Bloatspore plant :heavy_check_mark:</summary>
+  
+   > _"Bloat is the thick, pulpy-white tuber of **the bloatspore plant. It grows in dark, damp locations.**"_
+*   **Issue(s):** Bloatspores are said to grow in dark, damp and produce bloat, but there are none placed in game (though there is a mesh for them on the disc).
+*   **Solution(s):** [Herbalism for Purists](http://mw.modhistory.com/download-15-9321), [Graphic Herbalism](https://www.nexusmods.com/morrowind/mods/46599) and [Bloated Morrowind](http://mw.modhistory.com/download-90-7817) add bloatspores to the game and [Uvirith's Legacy](https://stuporstar.sarahdimento.com/) adds a Bloat Mine. The mesh is fixed by Gez in [this mod](http://mw.modhistory.com/download-13-5559).
+</details>
