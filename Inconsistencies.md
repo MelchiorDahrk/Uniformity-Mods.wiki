@@ -182,6 +182,22 @@
 </details>
 
 <details>
+  <summary>Green lichen locations :heavy_check_mark:</summary>
+  
+   > _"Green lichen is a hardy primitive plant with modest magical properties **that grows in the Ascadian Isles and Azura's Coast.**"_
+*   **Issue(s):** Green lichen locations are not consistent with this description.
+*   **Solution(s):** [MR Ingredients Dialogue](http://mw.modhistory.com/download-30-15226) changes ingredient descriptions to fix location inconsistencies.
+</details>
+
+<details>
+  <summary>Black anther locations :heavy_check_mark:</summary>
+  
+   > _"Black anther is a flowering plant **that grows along Azura's Coast.**"_
+*   **Issue(s):** Black Anther locations are not consistent with this description.
+*   **Solution(s):** [MR Ingredients Dialogue](http://mw.modhistory.com/download-30-15226) changes ingredient descriptions to fix location inconsistencies.
+</details>
+
+<details>
   <summary>Cavern of the Incarnate door :heavy_check_mark:</summary>
   
    > _"Nibani Maesa says that, if the star is the key -- Azura's Star -- then **the door may be seen only at dawn and dusk**, when Azura's Star is in the sky. Then the star would be the 'key' that opens the door."_
@@ -414,14 +430,6 @@
 </details>
 
 <details>
-  <summary>Fire petal locations :heavy_check_mark:</summary>
-  
-   > _"Green lichen is a hardy primitive plant with modest magical properties **that grows in the Ascadian Isles and Azura's Coast.**"_
-*   **Issue(s):** Green lichen locations are not consistent with this description.
-*   **Solution(s):** [MR Ingredients Dialogue](http://mw.modhistory.com/download-30-15226) changes ingredient descriptions to fix location inconsistencies.
-</details>
-
-<details>
   <summary>Nix-hound purple feeding spikes and rogue nix-hound :large_orange_diamond:</summary>
   
    > _"Two smaller but dangerous predators of Vvardenfell are the nix-hound and the rat. Cave rats are found everywhere, often in close proximities to their slightly larger relative, the cave rat and the rust rat. The nix-hound is a rangy quadruped **with long, purple feeding spikes**. Its cousin, the **rogue nix-hound**, is larger and much more dangerous."_
@@ -435,14 +443,6 @@
    > _"It is Almelexia's belief that the **Shrine of the Dead** can be reclaimed, and its power used for the good of Mournhold. **Although traditional Temple doctrine disavows ancestor worship, the Lady believes that it has its place, and that the power to be gained from the ancestors is great.**"_
 *   **Issue(s):** This ancient Dunmer shrine for communing with their departed ancestors appears in game as an Imperial Shrine.
 *   **Solution(s):** [Ancient Altar](https://www.nexusmods.com/morrowind/mods/47187) replaces the shrine with a Dunmer-styled model.
-</details>
-
-<details>
-  <summary>Fire petal locations :heavy_check_mark:</summary>
-  
-   > _"Black anther is a flowering plant **that grows along Azura's Coast.**"_
-*   **Issue(s):** Black Anther locations are not consistent with this description.
-*   **Solution(s):** [MR Ingredients Dialogue](http://mw.modhistory.com/download-30-15226) changes ingredient descriptions to fix location inconsistencies.
 </details>
 
 <details>
