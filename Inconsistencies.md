@@ -48,3 +48,11 @@ _Explicitly variant material_
 *   **Issue(s):** Guar meat is unavailable in-game.
 *   **Solution(s):** Added by [OAAB Integrations](https://www.nexusmods.com/morrowind/mods/49045), [Creatures XI](http://morrowind.nexusmods.com/mods/30563), [Guar Meat](http://mw.modhistory.com/download-44-7216), [Complete Morrowind](http://mw.modhistory.com/download-37-2912), [Morrowind Rebirth](http://www.moddb.com/mods/morrowind-rebirth), [Morrowind Crafting](http://mw.modhistory.com/download-53-10477)
 </details>
+
+<details>
+  <summary>Bittergreen slime and saltrice porridge :heavy_check_mark:</summary>
+  
+   > _"The staple is the **saltrice grain, usually eaten as a cooked porridge** mixed with scuttle (a cheese-like food from giant domesticated beetles). Hackle-lo (a hardy succulent edible leafy green) is a reliable year-round vegetable, eaten cooked or raw, and **bittergreen (a fast-growing slime triggered by rain)** is safe and nourishing when boiled, though highly toxic if eaten raw."_
+*   **Issue(s):** Bittergreen slime is not featured in game, scuttle does not drop from any beetles (Shalk?), saltrice porridge is not available in game.
+*   **Solution(s):** Both saltrice porridge and bittergreen slime are added by [OAAB Integrations](https://www.nexusmods.com/morrowind/mods/49045). Saltrice Porridge is added by [Complete Morrowind](http://mw.modhistory.com/download-37-2912) and [Necessities of Morrowind](http://mw.modhistory.com/download-37-12114)
+</details>
