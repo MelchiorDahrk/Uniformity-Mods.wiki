@@ -24,3 +24,11 @@ _Explicitly variant material_
 *   **Issue(s):** The grazelands are described as both arid and as having regular rainfall. Grazelands has a 10% chance of rain, whereas the Ascadian Isles only have a 5% chance. So, gameplay suggests that developers went with the regular rainfall concept. The Grazelands are also said to have NO roads or tracks, there are obviously some tracks through the Grazelands.
 *   **Solution(s):** [Trackless Grazeland](http://www.nexusmods.com/morrowind/mods/44194/) removes most of the roads from the Grazelands region. [MKM Less Road Signs](http://fullrest.ru/files/morrowind/testing-gameplay/mkm_less_roadsigns) (Russian) removes many of the road signs from the wilderness areas of Vvardenfell - not an exact match, but worth mentioning.
 </details>
+
+<details>
+  <summary>Ald Redaynia fishing village</summary>
+  
+   > _"The rugged coast and islands of northern and eastern Vvardenfell are called Azura's Coast. The region is rocky, infertile, and largely uninhabited, except for the outpost at Molag Mar, the Telvanni settlements at Sadrith Mora, the wizard towers at Tel Aruhn, Tel Mora, and Tel Branora, and Ahemmusa camp and the **remote fishing villages of Ald Redaynia** and Dagon Fel on the north coast. There are no roads; most travel is by boat. Despite the rocky terrain, a variety of plants thrive on the regular rainfall."_
+*   **Issue(s):** Ald Redaynia is said to have the ruin and a fishing village, there is only the ruined Wizard Tower in game.
+*   **Solution(s):** [Ald Redaynia Extended](http://mw.modhistory.com/download-87-6143), [Redaynia Restored](https://www.nexusmods.com/morrowind/mods/47646), and [Redaynia Village](https://www.nexusmods.com/morrowind/mods/17935) add a settlement to the site of Ald Redaynia
+</details>
