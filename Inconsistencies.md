@@ -2,7 +2,8 @@
 :heavy_check_mark: = mostly or completely implemented in one or more mods\
 :large_orange_diamond: = partially implemented in one or more mods\
 :x: = no known implementation in any mods
-  
+\
+\
 
 <details>
   <summary>Guar and Shalk herds :heavy_check_mark:</summary>
