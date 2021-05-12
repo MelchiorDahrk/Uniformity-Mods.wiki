@@ -70,5 +70,5 @@ _Explicitly variant material_
   
    > _"Undead creatures encountered on Vvardenfell include ghosts like the ancestor ghost, **guardian ancestor, wraith,** dwarven ghost, **dwarven guardian, and dwarven wraith**. A fleshy revenant is called a bonewalker, and includes the bonewalker and the greater bonewalker. Fleshless revenants include skeletons, skeleton archers, skeleton warriors, skeleton champions, and bonelords. Vampires, profane undead creatures, have been hunted almost to extinction."_
 *   **Issue(s):** Guardian Ancestors, Wraiths, Dwarven Guardians, and Dwarven Wraiths are not featured in game.
-*   **Solution(s):** None
+*   **Solution(s):** Wraiths were added by [The Undead](https://www.nexusmods.com/morrowind/mods/43030) and [Morrowind Comes Alive](https://www.nexusmods.com/morrowind/mods/6006)
 </details>
