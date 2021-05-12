@@ -398,7 +398,7 @@
 </details>
 
 <details>
-  <summary>Waste rate and rust chancre disease :heavy_check_mark:</summary>
+  <summary>Waste rate and rust chancre disease :large_orange_diamond:</summary>
   
    > _"Rust chancre is a mild common disease affecting a victim's mobility and behavior. Symptoms include swelling and rash, and painful muscle spasms. **It may be contracted from the waste rat.**"_
 *   **Issue(s):** Rust Chancre cannot be contracted from anything. The Waste Rat is not featured in the game.
