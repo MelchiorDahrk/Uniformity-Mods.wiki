@@ -92,3 +92,11 @@
 *   **Issue(s):** Winged Twilights do not drop Daedra Hearts
 *   **Solution(s):** [Twilight Heart Drops](http://www.nexusmods.com/morrowind/mods/43223/) makes Winged Twilights have a chance to drop Daedra Hearts
 </details>
+
+<details>
+  <summary>Cave rat and rust rat :heavy_check_mark:</summary>
+  
+   > _"Two smaller but dangerous predators of Vvardenfell are the nix-hound and the rat. Cave rats are found everywhere, often in close proximities to their slightly larger relative, **the cave rat and the rust rat**. The nix-hound is a rangy quadruped with long, purple feeding spikes. Its cousin, the rogue nix-hound, is larger and much more dangerous."_
+*   **Issue(s):** Rust Rats are not featured in game (could potentially be what ended up just being generic Rats - the mesh and textures for rats are named Rust Rats).
+*   **Solution(s):** [Unique Lore Friendly Cave Rats](https://www.nexusmods.com/morrowind/mods/47193) by PoodleSandwich retextures and resizes cave rats and assumes that the default rats are the "Rust Rats".
+</details>
