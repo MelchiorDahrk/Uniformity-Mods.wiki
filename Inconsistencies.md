@@ -300,3 +300,19 @@
 *   **Issue(s):** Wearing armor appears to have a negative impact on spell-casting, but this is not addressed in game (aside from the increase in fatigue loss penalty for encumbrance).
 *   **Solution(s):** [Mastering Magicka BETA](https://www.nexusmods.com/morrowind/mods/42269) adds this feature.
 </details>
+
+<details>
+  <summary>King's Oath blade :heavy_check_mark:</summary>
+  
+   > _"I reported to Tienius Delitian that Trels Varis had given me his word that he would not discuss King Helseth in 'The Common Tongue'. Tienius Delitian was very pleased with my service. He gave me 3000 gold to cover my expenses and a **'King's Oath' blade -- exactly like those used by the Royal Guard**. Only those sworn to the king's service and tested by great trials may use them. They bear deadly curses that kill thieves and traitors."_
+*   **Issue(s):** The Royal Guard don't actually use these weapons.
+*   **Solution(s):** [King's Oath Fix](http://www.nexusmods.com/morrowind/mods/43284/) adds King's Oath blades to Helseth's personal guards
+</details>
+
+<details>
+  <summary>Warlock's Ring :heavy_check_mark:</summary>
+  
+   > _Tamrielic Lore, regarding the Warlock's Ring: "It is best known for its ability to reflect spells cast at its wearer and to improve his or her speed **and to restore health**. No adventurer can wear the Warlock's Ring for long, for it is said that the Ring is Syrabane's alone to command."_
+*   **Issue(s):** The Warlock's Ring does not restore health when cast.
+*   **Solution(s):** [Corsair's MW Inconsistencies](https://www.nexusmods.com/morrowind/mods/45245/) adds restore health to the enchantment.
+</details>
