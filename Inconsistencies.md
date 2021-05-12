@@ -56,3 +56,11 @@ _Explicitly variant material_
 *   **Issue(s):** Bittergreen slime is not featured in game, scuttle does not drop from any beetles (Shalk?), saltrice porridge is not available in game.
 *   **Solution(s):** Both saltrice porridge and bittergreen slime are added by [OAAB Integrations](https://www.nexusmods.com/morrowind/mods/49045). Saltrice Porridge is added by [Complete Morrowind](http://mw.modhistory.com/download-37-2912) and [Necessities of Morrowind](http://mw.modhistory.com/download-37-12114)
 </details>
+
+<details>
+  <summary>Marshmerrow pulp ❌</summary>
+  
+   > _"The East Empire Company is a monopolistic mercantile enterprise chartered by the Emperor and managed by a board of directors appointed by the Emperor. The Company has sole authority to trade in certain goods, like flin, raw ebony, raw glass, and Dwemer artifacts, and it also enjoys favorable tariffs and regulations for import and export of other common and exotic goods, like kwama eggs, marshmerrow pulp, saltrice, and Telvanni bug musk."_
+*   **Issue(s):** Marshmerrow Pulp is not featured in game
+*   **Solution(s):** None
+</details>
