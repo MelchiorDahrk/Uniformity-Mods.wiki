@@ -398,7 +398,7 @@
 </details>
 
 <details>
-  <summary>Waste rate and rust chancre :heavy_check_mark:</summary>
+  <summary>Waste rate and rust chancre disease :heavy_check_mark:</summary>
   
    > _"Rust chancre is a mild common disease affecting a victim's mobility and behavior. Symptoms include swelling and rash, and painful muscle spasms. **It may be contracted from the waste rat.**"_
 *   **Issue(s):** Rust Chancre cannot be contracted from anything. The Waste Rat is not featured in the game.
@@ -411,4 +411,60 @@
    > _"Wither is a mild common disease that affects a victim's strength and endurance. Symptoms include loss of energy and shortness of breath. **It may be contracted from dreugh.**"_
 *   **Issue(s):** Wither cannot be contracted from the Dreugh. But it CAN be contracted from Dreamers.
 *   **Solution(s):** [Morrowind Advanced - BTB Edit](http://btb2.free.fr/files/morrowind_advanced.zip) (direct download) adds wither to dreugh.
+</details>
+
+<details>
+  <summary>Fire petal locations :heavy_check_mark:</summary>
+  
+   > _"Green lichen is a hardy primitive plant with modest magical properties **that grows in the Ascadian Isles and Azura's Coast.**"_
+*   **Issue(s):** Green lichen locations are not consistent with this description.
+*   **Solution(s):** [MR Ingredients Dialogue](http://mw.modhistory.com/download-30-15226) changes ingredient descriptions to fix location inconsistencies.
+</details>
+
+<details>
+  <summary>Nix-hound purple feeding spikes and rogue nix-hound :heavy_check_mark:</summary>
+  
+   > _"Two smaller but dangerous predators of Vvardenfell are the nix-hound and the rat. Cave rats are found everywhere, often in close proximities to their slightly larger relative, the cave rat and the rust rat. The nix-hound is a rangy quadruped **with long, purple feeding spikes**. Its cousin, the **rogue nix-hound**, is larger and much more dangerous."_
+*   **Issue(s):** The nix-hound has green feeding spikes. The rogue nix-hound is not featured in game.
+*   **Solution(s):** Purple feeding spikes from EJ-12 [download](http://yadi.sk/d/Za0mL1RMAoRGw), and [Fix-hound](http://www.nexusmods.com/morrowind/mods/43282/) by Reizeron
+</details>
+
+<details>
+  <summary>Shrine of the Dead :heavy_check_mark:</summary>
+  
+   > _"It is Almelexia's belief that the **Shrine of the Dead** can be reclaimed, and its power used for the good of Mournhold. **Although traditional Temple doctrine disavows ancestor worship, the Lady believes that it has its place, and that the power to be gained from the ancestors is great.**"_
+*   **Issue(s):** This ancient Dunmer shrine for communing with their departed ancestors appears in game as an Imperial Shrine.
+*   **Solution(s):** [Ancient Altar](https://www.nexusmods.com/morrowind/mods/47187) replaces the shrine with a Dunmer-styled model.
+</details>
+
+<details>
+  <summary>Fire petal locations :heavy_check_mark:</summary>
+  
+   > _"Black anther is a flowering plant **that grows along Azura's Coast.**"_
+*   **Issue(s):** Black Anther locations are not consistent with this description.
+*   **Solution(s):** [MR Ingredients Dialogue](http://mw.modhistory.com/download-30-15226) changes ingredient descriptions to fix location inconsistencies.
+</details>
+
+<details>
+  <summary>Package for Caius Cosades :heavy_check_mark:</summary>
+  
+   > _"My orders are to go to the town of Balmora in Vvardenfell District and report to a man named Caius Cosades. To find out where he lives, I should ask in Balmora at the cornerclub called South Wall. When I find Caius Cosades, I must give him a **package of documents**, and wait for further orders."_
+*   **Issue(s):** You don't get a "package of documents." The model is a single note.
+*   **Solution(s):** [FMI - Caius Big Package](https://www.nexusmods.com/morrowind/mods/47580) uses a new model for the package.
+</details>
+
+<details>
+  <summary>Shock salts :heavy_check_mark:</summary>
+  
+   > _"The storm atronach is a powerful Daedric summoning associated with elemental lightning. Crystalline elemental shock compounds called **shock salts** may be salvaged from the remains of banished storm atronachs."_
+*   **Issue(s):** Storm Atronachs in Morrowind, Oblivion, and Skyrim drop Void Salts but no Shock Salts.
+*   **Solution(s):** [Morrowind Rebirth](http://www.moddb.com/mods/morrowind-rebirth) replaces "shock salts" with "void salts" in the dialogue entry.
+</details>
+
+<details>
+  <summary>Saltrice plantations in northern Vvardenfell :x:</summary>
+  
+   > _"It seemed that Torik had been orphaned as  a very young age and sent to live with his uncle, **a saltrice plantation owner in Sheogorad in northern Vvardenfell.**"_
+*   **Issue(s):** There are no saltrice plantations in northern Vvardenfell.
+*   **Solution(s):** None
 </details>
