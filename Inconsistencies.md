@@ -132,3 +132,43 @@
 *   **Issue(s):** Least Kagouti are not featured in game. (implies Great Kagouti may exist...).
 *   **Solution(s):** [Morrowind Advanced - BTB Edit](http://btb2.free.fr/files/morrowind_advanced.zip) (direct download) removes "least" from this dialogue entry.
 </details>
+
+<details>
+  <summary>Dusky alit :heavy_check_mark:</summary>
+  
+   > _"Rockjoint is an acute common disease affecting a victim's manual dexterity. Symptoms include painful swelling and immobility of all joints. It may be contracted from the domesticated guar or **dusky alit**."_
+*   **Issue(s):** Dusky Alit are not featured in game.
+*   **Solution(s):** [Morrowind Advanced - BTB Edit](http://btb2.free.fr/files/morrowind_advanced.zip) (direct download) replaces "domesticated guar or dusky alit" with "wild guar.".
+</details>
+
+<details>
+  <summary>Dreugh hide :heavy_check_mark:</summary>
+  
+   > _"Fur armor is a light armor style popular among Nord barbarians. Dreugh is a remarkably strong Dunmer medium armor, **made from Dreugh hide**. But the most famous exotic armor is Dwemer, or Dwarvish armor, a highly ornate heavy armor valued as much for its rarity and antique craftsmanship as for its distinctive impact-absorbing qualities in combat."_
+*   **Issue(s):** Dreugh Hide is not featured in game.
+*   **Solution(s):** [OAAB Integrations](https://www.nexusmods.com/morrowind/mods/49045) adds dreugh shell
+</details>
+
+<details>
+  <summary>Fire petal locations :heavy_check_mark:</summary>
+  
+   > _"Fire petals have modest magical properties, and are collected from the fire fern plant **that grows on Red Mountain, in Molag Mar, and on Azura's Coast.**"_
+*   **Issue(s):** Fire Petal locations are not consistent with this description.
+*   **Solution(s):** [MR Ingredients Dialogue](http://mw.modhistory.com/download-30-15226) changes ingredient descriptions to fix location inconsistencies.
+</details>
+
+<details>
+  <summary>Kreshweed fiber locations :heavy_check_mark:</summary>
+  
+   > _"Kreshweed fiber is a resinous fiber with modest magical properties that comes from the coarse grass of the Grazelands and Azura's Coast called kreshweed."_
+*   **Issue(s):** Kreshweed locations are not consistent with this description.
+*   **Solution(s):** [MR Ingredients Dialogue](http://mw.modhistory.com/download-30-15226) changes ingredient descriptions to fix location inconsistencies.
+</details>
+
+<details>
+  <summary>Kreshweed fiber locations :heavy_check_mark:</summary>
+  
+   > _"The sweet pulp of marshmerrow reeds is a delectable foodstuff, and when eaten fresh or prepared, it has modest healing properties. Marshmerrow is an important cash crop of **the farms and plantations of the Ascadian Isles, but it also grows wild in the Grazelands and on Azura's Coast.**"_
+*   **Issue(s):** Marshmerrow locations are not consistent with this description.
+*   **Solution(s):** [MR Ingredients Dialogue](http://mw.modhistory.com/download-30-15226) changes ingredient descriptions to fix location inconsistencies.
+</details>
