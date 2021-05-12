@@ -14,7 +14,7 @@ Please note, that I'm not stating that the way the gameplay turned out is automa
 
 The list will be divided into several different categories:
 
-1. **Inconsistencies:** Explicitly variant material; those things which are said to exist in dialogue or books but which do not appear or are not recognized in the game.
+1. **[Inconsistencies:](wiki/Inconsistencies)** Explicitly variant material; those things which are said to exist in dialogue or books but which do not appear or are not recognized in the game.
 2. **Ineffectuals:** Implicitly variant material; those things which aren't explicitly absent from the game but which are severely underdeveloped.
 3. **Inferences**: Conclusions drawn from underdeveloped or hinted at material. These are much more subjective. Take it or leave it.
 4. **Information:** Items of somewhat obscure information hidden in the game's text.
