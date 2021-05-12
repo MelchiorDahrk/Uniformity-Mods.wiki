@@ -2,7 +2,7 @@ _Explicitly variant material_
 
 
 <details>
-  <summary>Guar and Shalk herds</summary>
+  <summary>Guar and Shalk herds :heavy_check_mark:</summary>
   
    > _"I am a herder. I watch over the tribe's **herds of guar and shalk**. I butcher the guar and shalk and preserve their meats to feed the tribe. I tan the guar hides, render the shalk resins, and season the shalk shells. Then the tribe's craftsmen take these things and make the things we need for ourselves, and the things we sell to traders and other tribes."_
 *   **Issue(s):** Ashlander Guar and Shalk herds are not featured in game
@@ -10,7 +10,7 @@ _Explicitly variant material_
 </details>
 
 <details>
-  <summary>Excise cutters</summary>
+  <summary>Excise cutters :heavy_check_mark:</summary>
   
    > _"Also called 'the Smuggler's Coast', the region's secluded coves and islands provide refuge for criminal trade, and the frequent rain and fog hides small boats from **Excise cutters.**"_
 *   **Issue(s):** There are no Excise Cutters in the game
@@ -18,7 +18,7 @@ _Explicitly variant material_
 </details>
 
 <details>
-  <summary>Trackless and rainy grazelands</summary>
+  <summary>Trackless and rainy grazelands :heavy_check_mark:</summary>
   
    > _"Except for the settled southwest, Vvardenfell is covered by hostile desert wastes, **arid grasslands**, and volcanic badlands, and thinly populated by the nomadic Ashlander tribes." "**The regular rain and dark soils of the Grazelands** produce the rich grazing for Ashlander herds that gives the region its name. The region lies in the northeast of Vvardenfell, sandwiched between the Ashlands and Azura's Coast. Permanent settlements include Vos village and the towers of Tel Vos and Tel Fyr. The Ashlanders of Zainab camp move their herds across the plains in search of fresh grazing. **There are no roads or tracks**, but travel is easy across the open plains."_
 *   **Issue(s):** The grazelands are described as both arid and as having regular rainfall. Grazelands has a 10% chance of rain, whereas the Ascadian Isles only have a 5% chance. So, gameplay suggests that developers went with the regular rainfall concept. The Grazelands are also said to have NO roads or tracks, there are obviously some tracks through the Grazelands.
@@ -26,7 +26,7 @@ _Explicitly variant material_
 </details>
 
 <details>
-  <summary>Ald Redaynia fishing village</summary>
+  <summary>Ald Redaynia fishing village :heavy_check_mark:</summary>
   
    > _"The rugged coast and islands of northern and eastern Vvardenfell are called Azura's Coast. The region is rocky, infertile, and largely uninhabited, except for the outpost at Molag Mar, the Telvanni settlements at Sadrith Mora, the wizard towers at Tel Aruhn, Tel Mora, and Tel Branora, and Ahemmusa camp and the **remote fishing villages of Ald Redaynia** and Dagon Fel on the north coast. There are no roads; most travel is by boat. Despite the rocky terrain, a variety of plants thrive on the regular rainfall."_
 *   **Issue(s):** Ald Redaynia is said to have the ruin and a fishing village, there is only the ruined Wizard Tower in game.
@@ -34,7 +34,7 @@ _Explicitly variant material_
 </details>
 
 <details>
-  <summary>Seyda Neen Grand Pharos lighthouse</summary>
+  <summary>Seyda Neen Grand Pharos lighthouse :x:</summary>
   
    > _"**The piercing light of the Grand Pharos** at the mouth of the harbor of the port village of Seyda Neen is a beacon to mariners throughout the Inner Sea. Most visitors from the Empire make landfall at the port of Seyda Neen, where they are processed by the Imperial Census and Excise Commission agents of the Coastguard station. The Coastguard cutters docked here control smuggling and piracy on the Inner Sea."_
 *   **Issue(s):** The lighthouse in Seyda Neen is said to be called the Grand Pharos - this name is not used for the cell name. Coastguard Cutters are said to be docked here, but none are.
