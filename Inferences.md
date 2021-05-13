@@ -57,7 +57,7 @@
   <summary>Drerel Indaren, worse for the wear :x:</summary>
   
    > _"While wandering near Ald'ruhn, I found Drerel Indaren, hiding among some rocks. He has been attacked by some nix hounds while traveling with his wife, and **looks a little worse for the wear.**"_
-*   **Inference(s):** He could have some tattered/bloody clothes.
+*   **Inference(s):** He could have some tattered/bloody clothes. But his scarred face may be meant to imply this.
 *   **Related Mod(s):** None
 </details>
 
