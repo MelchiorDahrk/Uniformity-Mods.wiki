@@ -154,7 +154,7 @@
   
    > _"[suran is] a busy port on the north shore of Lake Masobi, in the northwest corner of the Ascadian Isles. You can get there by going east from Pelagiad and around the north side of the Dren Plantation, following the roads east until you reach Suran. You can also take a Silt Strider there from Molag Mar or Vivec."_
 *   **Issue(s):** Suran does not have a busy port. Not a single boat is there.
-*   **Solution(s):** [New Suran](http://mw.modhistory.com/download-87-10026) adds a small dock, but still no busy port!
+*   **Solution(s):** [New Suran](http://mw.modhistory.com/download-87-10026) adds a small dock. [Suran - The Pearl of the Ascadian Isles](https://www.nexusmods.com/morrowind/mods/48675) and [Docks of Suran](https://www.nexusmods.com/morrowind/mods/44853) add docks to the city.
 </details>
 
 <details>
