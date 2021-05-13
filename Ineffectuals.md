@@ -130,7 +130,7 @@
   
    > _"Gravedust is spirit-affinitive dust **taken from remains buried in consecrated ground.**"_
 *   **Issue(s):** Gravedust cannot be taken from remains buried in consecrated ground such as ash pits, mummies, and urns.
-*   **Solution(s):** [Realistic Ashpits](http://mw.modhistory.com/download-90-11071) adds gravedust as a drop from ash pits. [Srikandi's Alchemy](http://mw.modhistory.com/download-1-12192) adds gravedust to urns.
+*   **Solution(s):** [Realistic Ashpits](http://mw.modhistory.com/download-90-11071) adds gravedust as a drop from ash pits. [Srikandi's Alchemy](http://mw.modhistory.com/download-1-12192), [OAAB Integrations](https://www.nexusmods.com/morrowind/mods/49045), [FMI - Misc](https://www.nexusmods.com/morrowind/mods/47637), and [Loot Well Urned](https://www.nexusmods.com/morrowind/mods/44976) all add gravedust to urns.
 </details>
 
 <details>
