@@ -518,9 +518,9 @@
 </details>
 
 <details>
-  <summary>Tel Fyr location :x:</summary>
+  <summary>Tel Fyr location :heavy_check_mark:</summary>
   
    > _"Permanent settlements in the Grazelands include Vos village and the towers of Tel Vos and **Tel Fyr**."_
 *   **Issue(s):** Tel Fyr is not in the Grazelands
-*   **Solution(s):** None
+*   **Solution(s):** [LDM](https://www.nexusmods.com/morrowind/mods/48273) fixes the location referenced in dialogue.
 </details>
