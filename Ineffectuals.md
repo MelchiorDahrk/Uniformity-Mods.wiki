@@ -334,9 +334,89 @@
 </details>
 
 <details>
-  <summary>Gnisis docks :x:</summary>
+  <summary>Fundraising dinner at Fort Moonmoth :x:</summary>
   
    > _"After I pressed him, Benunius Agrudilius yielded and gave me a bottle of Cyrodilic brandy for the **fundraising dinner at Fort Moonmoth.**"_
 *   **Issue(s):** The fundraising dinner never takes place!
+*   **Solution(s):** None
+</details>
+
+<details>
+  <summary>Sadrith Mora, Tel Naga treasury :x:</summary>
+  
+   > _"Fast Eddie offered to bring me **the Ring of Equity from a hidden place in Master Neloth's treasury** if I bring him one of the keys for Tel Naga. Any guard should have a key as should Master Neloth himself."_
+*   **Issue(s):** There is no treasury in Tel Naga.
+*   **Solution(s):** None
+</details>
+
+<details>
+  <summary>Redoran Master helm :heavy_check_mark:</summary>
+  
+   > _"The destruction discipline is the mastery of the spell effects of the College of Destruction. The destruction spells harm living and undead creatures, and mages specializing in destruction are usually **war wizards.**"_
+*   **Issue(s):** The class of War Wizard (possibly a Dunmer class) has been replaced by the Imperial Class of Battle Mage.
+*   **Solution(s):** [29 Custom Classes](http://mw.modhistory.com/download-20-10469) includes a War Wizard class.
+</details>
+
+<details>
+  <summary>Kwama queen death consequences :x:</summary>
+  
+   > _"You have killed the queen? That is unfortunate. Wait a few days and return to the mind to **see if a new queen has been born** If not, the mine is lost forever and I will be somewhat disappointed."_
+*   **Issue(s):** No Kwama Queens respawn and mines do not die off after the queen is dead.
+*   **Solution(s):** None
+</details>
+
+<details>
+  <summary>Cliff racer plumes :x:</summary>
+  
+   > _"Racer plumes from the native bird-like cliff racer are **used locally and throughout the Empire as decorations for garments and household goods.**"_
+*   **Issue(s):** And yet they are not seen used anywhere (despite ashlanders wearing furry pelts from unknown animals). Plus, they're rather ugly in game, and are of unclear origin from the Cliff Racer. It is possible that the feathers worn in ashlander headresses were intended to be cliff racer plumes and yet they come from no part of the cliff racers shipped with the game. Note how the description calls the cliff racers "bird-like" rather than pterodactyl like.
+*   **Solution(s):** None
+</details>
+
+<details>
+  <summary>Dreugh nests :x:</summary>
+  
+   > _"**There are nests of dreugh somewhere along the Bitter Coast.** They're not to be trifled with. I don't think the value of the hide is worth the trouble. But it's the challenge and danger itself that attracts some people. More power to them."_
+*   **Issue(s):** There are no nests of dreugh along the Bitter Coast. The closest possible thing to a nest could be Koal Cave. The concept of dreugh nests is underdeveloped.
+*   **Solution(s):** None
+</details>
+
+<details>
+  <summary>"Secure" the South Wall :x:</summary>
+  
+   > _"Sugar-Lips Habasi told me that one of the masters of locks and traps has been living here in Balmora, but has not contacted the Thieves Guild. I should find this Altmer and **convince him to help secure the South Wall.**"_
+*   **Issue(s):** Hecerinde "secures" the South Wall, but nothing changes.
+*   **Solution(s):** None
+</details>
+
+<details>
+  <summary>Armorer's hammer kit :x:</summary>
+  
+   > _"Nothing to it. Just get yourself an armorer's hammer and start banging away. Of course, you don't literally use the hammer on a blade's edge. Unless you're a barbarian. **The 'armorer's hammer' is just a package deal, a complete portable kit for maintaining your armor and weapons in the field.** And my advice is pay a smith to do your repairs unless you have a decent skill as an armorer."_
+*   **Issue(s):** The armorer's hammers do not have any indication of being a "kit" in the game.
+*   **Solution(s):** None
+</details>
+
+<details>
+  <summary>Ashlanders raiding villages and scrapping with legions :large_orange_diamond:</summary>
+  
+   > _"It's not bad enough with the blight storms this year, but **the Ashlanders are also going crazy, jumping caravans and pilgrims, raiding villages, scrapping with the Legions**. They ought to send the Legions out and teach them a lesson." "There is bad magic in the dust from Red Mountain. The grass dies, the kwama and guar go mad, bite and fight. These are very hard times for the tribes, **so the tribes go raiding**. Here there is not blight, and I live in big house and get rich and soft like a fat trader."_
+*   **Issue(s):** The rogue ashlanders in the game do not directly scrap with anyone aside from the player. There are mods which make some of them side with the Sixth House, but not address this issue directly. Also, it should be considered that the tribes may be raiding because the empire and house elves refuse them aid. Perhaps they want the ancestral lands of the Ashlanders and are trying to force them into extinction.
+*   **Solution(s):** [OAAB Grazelands](https://www.nexusmods.com/morrowind/mods/49075) deals with this theme somewhat for the Grazelands tribes.
+</details>
+
+<details>
+  <summary>Corprus men at nightt :heavy_check_mark:</summary>
+  
+   > _"The 'corprus men,' they crawl from under the mountain. **They prey in the night like demons. They follow the blight storms, walk in the storms, bring death, disease**. Hunters won't hunt, herders won't herd. Scared to go out on the land. Ahemmusa are people of peace, not of war. We fight, we die; we don't fight, we die. We must have help, or there will be nothing left."_
+*   **Issue(s):** Corprus beasts should spawn at night if the player sleeps in a blight storm. Or even be found in them naturally (e.g. override creature spawns during storms).
+*   **Solution(s):** [Blight is Coming](https://www.nexusmods.com/morrowind/mods/47649) adds a chance for corprus beasts to spawn near the player during them.
+</details>
+
+<details>
+  <summary>Lunatic and loser Telvanni :x:</summary>
+  
+   > _"We've been lucky. We really pushed the Duke and the other Houses when we grabbed Tel Vos. And when he didn't put up  much of a fight to protect the settlement charters, **we sent out our losers and lunatics to stake new claims**. Some will survive, some won't. But Hlaalu and Redoran have to respond. And in the end, the ones that survive give us more power and influence here on Vvardenfell."_
+*   **Issue(s):** The "rogue" Telvanni found in Velothi Towers are described as the "losers and lunatics" of the House yet they have fairly ordinary personalities when you meet some of them in the Telvanni quests. Could be made more eccentric.
 *   **Solution(s):** None
 </details>
