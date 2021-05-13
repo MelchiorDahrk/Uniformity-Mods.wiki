@@ -62,7 +62,7 @@
 </details>
 
 <details>
-  <summary>Kwama foragers in cave :x:</summary>
+  <summary>Ash salt deposits :x:</summary>
   
    > _"Ash salts are hard grey crystals **formed from the ash deposited by ash storms in the ash wastes and lava fields**. Ash salts are most often collected from the remains of creatures like the ash slave, the ash ghoul, and ash zombie."_
 *   **Issue(s):** Implies that ash salts may be a harvestable ingredient/material in the Ashlands - from Ash Piles/Drifts.
