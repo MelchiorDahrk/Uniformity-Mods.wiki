@@ -222,7 +222,7 @@
 </details>
 
 <details>
-  <summary>Ordinator armor contraband :x:</summary>
+  <summary>Mainland travel - disease checks :x:</summary>
   
    > _"Apparently, the Dark Brotherhood does not have a large base of operations here on Vvardenfell, but has a very large contingent in Mournhold. **Due to the Blight, no residents are allowed to travel to the capital city, and all visits are made only by the special order of Duke Dren**."_
 *   **Inference(s):** Asciene Rane transports the player to the mainland without even bothering to check if he/she is diseased. She should cast a spell of cure blight on the player just in case. Or check for papers from the Duke.
