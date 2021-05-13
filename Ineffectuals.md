@@ -182,7 +182,7 @@
 </details>
 
 <details>
-  <summary>Ashlander economy :x:</summary>
+  <summary>Chitin ashlander yurt frames :x:</summary>
   
    > _"Ashlander nomadic camps have portable huts of **hides stretched on chitin frames**. These huts can be quickly dismantled and packed atop a guar when moving to new grazing and hunting grounds. The khan's hut is simply a larger, more elaborate version of a family hut."_
 *   **Issue(s):** Ashlander yurts appear to use wooden frames, based on the texture, not chitin. And they are never seen dismantled or moved in the game.
