@@ -302,14 +302,6 @@
 </details>
 
 <details>
-  <summary>Shuran Island :x:</summary>
-  
-   > _"Take this food and drink to Sendas Sathis. He's a hermit who lives on **Shuran Island** between Sheogorad and Vvardenfell. Take a boat to Dagon Fel and then go towards Rotheran. Shuran Island is just west of Rotheran. I will mark this stronghold on your map."_
-*   **Issue(s):** Shuran Island is only referred to this one time. You'd think that scouts would be able to direct you there.
-*   **Solution(s):** None
-</details>
-
-<details>
   <summary>Market Canton in Vivec :x:</summary>
   
    > _"I spoke with Miun-Gei and asked for contact in the Dark Brotherhood. Miun-Gei told me to speak with Tsrazami, a Khajiit who is also in the **Market Canton**. I should report her name to the Grandmaster."_
