@@ -174,11 +174,11 @@
 </details>
 
 <details>
-  <summary>Ashlander economy :x:</summary>
+  <summary>Ashlander economy :large_orange_diamond:</summary>
   
    > _"**I am a herder. I watch over the tribe's herds of guar and shalk. I butcher the guar and shalk and preserve their meats to feed the tribe. I tan the guar hides, render the shalk resins, and season the shalk shells. Then the tribe's craftsmen take these things and make the things we need for ourselves, and the things we sell to traders and other tribes.**"_
 *   **Issue(s):** This description of Ashlander economy is severely underdeveloped in the game. And there are no shalk shells present in the game.
-*   **Solution(s):** None
+*   **Solution(s):** [The Ashlanders](https://www.nexusmods.com/morrowind/mods/49221) partially addresses this.
 </details>
 
 <details>
