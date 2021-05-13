@@ -158,7 +158,7 @@
 </details>
 
 <details>
-  <summary>Ilunibi Caverns, old sea cave :x:</summary>
+  <summary>Vivec guar stable :x:</summary>
   
    > _"We've gotten near Vivec, and Teris has told me that the **Rollie isn't allowed to enter the city proper**. He'll have to wait outside while we continue on."_
 *   **Issue(s):** Since guars aren't allowed in Vivec, there should really be a stable so that other traders can leave their guars outside instead of just standing around.
