@@ -510,7 +510,7 @@
 </details>
 
 <details>
-  <summary>Dubdilla location :x:</summary>
+  <summary>Dubdilla location :heavy_check_mark:</summary>
   
    > _"So, you do not enjoy the blood hunger, little leech? Do you miss the warmth of the sun? I can obtain the cure for you, but you will help me first. You will find my daughter, Molag Grunda, in the **dungeon Dubdilla below Mt. Assarnibibi**. There she hides with her consort, the lowly atronach Nomeg Gwai. She believes hiding in a sorcerer's cave will shield her from my eyes. Foolish girl!"_
 *   **Issue(s):** Contrary to Molag Bal's description, Dubdilla is found in the Grazelands south of Tel Vos.
