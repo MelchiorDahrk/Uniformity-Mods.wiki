@@ -310,11 +310,11 @@
 </details>
 
 <details>
-  <summary>Gnisis docks :x:</summary>
+  <summary>Gnisis docks :heavy_check_mark:</summary>
   
    > _"Mansilamat Vabdas died recently in the eggmine. He is survived by his wife who now owns a parcel of land we could use for another dock. Talk to the Widow Vabdas and get the deed to her land. Don't take ""no"" for an answer. Get me that land deed."_
 *   **Issue(s):** Even if you steal the land deed, no dock is ever built.
-*   **Solution(s):** None
+*   **Solution(s):** [Gnisis Docks](https://www.nexusmods.com/morrowind/mods/45994) addresses this.
 </details>
 
 <details>
