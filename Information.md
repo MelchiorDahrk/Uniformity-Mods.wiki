@@ -108,3 +108,99 @@
 *   **Information:** Shuran Island only has one reference in the game! http://www.uesp.net/maps/mwmap/mwmap.shtml?centeron=Sendus+Sathis. Not even scouts refer to it.
 *   **Related Mod(s):** None
 </details>
+
+<details>
+  <summary>Sulfur pits, steampits :x:</summary>
+  
+   > _"I have been given a Writ for the honorable execution of Sarayn Sadus. He may be found in Zaintirari. I should first head to the Erabenimsun Camp and then go northwest until I reach **a steampit**. Zaintirari is north of **the steampit**, but hidden from view."_
+*   **Information:** The sulfur pits in the game which steam are called steampits.
+*   **Related Mod(s):** None
+</details>
+
+<details>
+  <summary>Skaal nature magic :x:</summary>
+  
+   > _"Wind-Eye was pleased that I was able to return the Totem of Claw and Fang from the Tombs of Skaalara, and rewarded me with knowledge of **the Skaal nature magic. He has taught me the Skaal ritual to summon a wolf** to fight by my side." "Long-Tooth tells me that during the Ristaag, we will seek out **the Spirit Bear that Wind-Eye has conjured** using the Totem of Claw and Fang. We are to slay it and bring its heart back to the shaman. If the hunt fails, or is not completed by daybreak, it is said that bad fortunes will fall on the Skaal people."_
+*   **Information:** Skaal nature magic (a new type of magic? like wood elves perhaps?). Such as conjuring bears and wolves
+*   **Related Mod(s):** None
+</details>
+
+<details>
+  <summary>Personal magicka signature :x:</summary>
+  
+   > _"Yagrum Bagarn says he has harmonized Wraithguard with **my personal magicka signature**. Now, the first time I equip Wraithguard, I will experience a terrible shock. If I am in perfect health, and I have fortified my health as much as possible, there is a good chance I will survive. But I MUST fortify my health as much as possible beforehand. Afterwards, Wraithguard should be working as designed, and everything will be fine."_
+*   **Information:** What is someone's personal magicka signature? Is that the Dwemer term for soul or maybe animus?
+*   **Related Mod(s):** None
+</details>
+
+<details>
+  <summary>Daedra Lords built the shrines :x:</summary>
+  
+   > _"When the Velothi first came to Morrowind, they worshipped our most terrible ancestors, **the Daedra Lords. Legends say the Daedra Lords themselves built these great shrines, because mortals could not build anything grand enough to suit them**. When the Tribunal claimed to have tamed the Daedra Lords, they forbid the worship of the Bad Daedra, Malacath, Mehrunes Dagon, Molag Bal, and Sheogorath."_
+*   **Information:** Legends say the Daedra built the daedric shrines themselves.
+*   **Related Mod(s):** None
+</details>
+
+<details>
+  <summary>Kagouti pack leader :x:</summary>
+  
+   > _"Theldyn Virith told me that Kagouti have been attacking traders between Ald'ruhn and Gnisis. Theldyn Virith believes there must be a Kagouti den just south of the Ouada Samsi. He asked me to find and kill **the pack leader.**"_
+*   **Information:** Kagouti function in packs, with a pack leader or Alpha Kagouti.
+*   **Related Mod(s):** None
+</details>
+
+<details>
+  <summary>Enchanted scrolls with images :heavy_check_mark:</summary>
+  
+   > _"Scrolls of summoning are, without exception, based on the Law of Similarity as you must know. While others use parts of the creature, such as Daedra skin for summoning Daedra, I have developed a new methods, based on a recovered Dwemer machine. My scrolls only have an image of the Daedra, which works almost as well as a Daedra skin or heart... And at a fraction of the cost."_
+*   **Information:** Summoning scrolls are often made using a portion of the Daedra such as skin or heart. It is also possible to use an image of the daedra. Milyn Faram uses a Dwemer machine to create the image.
+*   **Related Mod(s):** This is expanded upon in [OAAB Grazelands](https://www.nexusmods.com/morrowind/mods/49075) (you even get to see this dwemer machine).
+</details>
+
+<details>
+  <summary>Orcish thief punishment :x:</summary>
+  
+   > _"We cut of the hand that steals. Know this, thief."_
+*   **Information:** Orcs cut off the hand of a thief.
+*   **Related Mod(s):** None
+</details>
+
+<details>
+  <summary>Female->Female Bosmer interaction :x:</summary>
+  
+   > _"What is it, sister?"_
+*   **Information:** Dialogue note: Female Bosmer call one another "Sister".
+*   **Related Mod(s):** None
+</details>
+
+<details>
+  <summary>Marshsisters and marshbrothers :x:</summary>
+  
+   > _"Sunned and warm, marshsister." "Sunned and warm, marshbrother."_
+*   **Information:** Dialogue note: Argonians call each other marshbrother and marshsister.
+*   **Related Mod(s):** None
+</details>
+
+<details>
+  <summary>Khajiit eat other races? :x:</summary>
+  
+   > _"So small and tasty. I will enjoy eating you." "I will feast well on you, Argonian."_
+*   **Information:** Dialogue note: Apparently Khajiit like eating the other races... or more likely it's a popular threat.
+*   **Related Mod(s):** None
+</details>
+
+<details>
+  <summary>Nectar of shor + Rieklings attack Thirsk :x:</summary>
+  
+   > _"Hail, good %PCName! Skjoldr Wolf-Runner is my name. I am the chieftain of Thirsk, and welcome you to our home.  You'll not find a better mead hall anywhere, not even in Skyrim. For one hundred years Thirsk has **withstood all manner of attack, from the snow and hail to those infernal Rieklings**. But the mead hall still stands, and its hospitality is unmatched. Please, stay and relax. Enjoy our fine drink, and seek shelter from the cold.  Here, my friend -- taste the **nectar of Shor**!"_
+*   **Information:** Thirsk has been attacked by Rieklings in the past. Obviously in Dragonborn they finally take the hall. Mead is referred to here as the nectar of Shor.
+*   **Related Mod(s):** None
+</details>
+
+<details>
+  <summary>Morag Tong retirement island: Vounoura :x:</summary>
+  
+   > _"Whenever any of our holy workers becomes too famous to continue the crusade, **we send them to an island called Vounoura**. It's not more than a month's voyage by boat, and I've arranged for a delightful estate for your sanctuary,"_
+*   **Information:** There is an island that retired Morag Tong members are sent to.
+*   **Related Mod(s):** None
+</details>
