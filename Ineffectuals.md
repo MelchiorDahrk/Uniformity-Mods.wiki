@@ -398,7 +398,7 @@
 </details>
 
 <details>
-  <summary>Corprus men at nightt :heavy_check_mark:</summary>
+  <summary>Corprus men at night :heavy_check_mark:</summary>
   
    > _"The 'corprus men,' they crawl from under the mountain. **They prey in the night like demons. They follow the blight storms, walk in the storms, bring death, disease**. Hunters won't hunt, herders won't herd. Scared to go out on the land. Ahemmusa are people of peace, not of war. We fight, we die; we don't fight, we die. We must have help, or there will be nothing left."_
 *   **Issue(s):** Corprus beasts should spawn at night if the player sleeps in a blight storm. Or even be found in them naturally (e.g. override creature spawns during storms).
@@ -411,4 +411,12 @@
    > _"We've been lucky. We really pushed the Duke and the other Houses when we grabbed Tel Vos. And when he didn't put up  much of a fight to protect the settlement charters, **we sent out our losers and lunatics to stake new claims**. Some will survive, some won't. But Hlaalu and Redoran have to respond. And in the end, the ones that survive give us more power and influence here on Vvardenfell."_
 *   **Issue(s):** The "rogue" Telvanni found in Velothi Towers are described as the "losers and lunatics" of the House yet they have fairly ordinary personalities when you meet some of them in the Telvanni quests. Could be made more eccentric.
 *   **Solution(s):** None
+</details>
+
+<details>
+  <summary>Blighted kwama mine = blighted workers :heavy_check_mark:</summary>
+  
+   > _"I have heard that **the Blight has infested the Mudan-Mul Egg Mine.**" "You are? Wait... I heard that mine was blighted. You won't find any miners willing to work in a **blighted mine.**"_
+*   **Issue(s):** If an egg mine is blighted, it makes sense for the worker standing outside to be blighted as well.
+*   **Solution(s):** [Blighted Mine Means Blighted Workers](https://www.nexusmods.com/morrowind/mods/33920) addresses this.
 </details>
