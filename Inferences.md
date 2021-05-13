@@ -70,11 +70,11 @@
 </details>
 
 <details>
-  <summary>Champion of Clutter :x:</summary>
+  <summary>Champion of Clutter :heavy_check_mark:</summary>
   
    > _"I have delivered the Dwemer tableware to Detritus Caria, and **secured my position as the Champion of Clutter** for all time."_
 *   **Inference(s):** The clutter you collect for Detritus should begin collecting in his room and the Champion of Clutter should be an actual faction title.
-*   **Related Mod(s):** None
+*   **Related Mod(s):** [Champion of Clutter](https://www.nexusmods.com/morrowind/mods/47377)
 </details>
 
 <details>
