@@ -524,3 +524,19 @@
 *   **Issue(s):** Tel Fyr is not in the Grazelands
 *   **Solution(s):** [LDM](https://www.nexusmods.com/morrowind/mods/48273) fixes the location referenced in dialogue.
 </details>
+
+<details>
+  <summary>Aggressive wild guar :heavy_check_mark:</summary>
+  
+   > _"The two most common herd animals of the Ashlanders are the guar and the shalk. The guar is a large biped, trained as a beast of burden, and raised for meat and hides. **Wild guard (sic) are encountered in the wilderness; they're usually quite peaceful**. The shalk is a large, unaggressive beetle, raised for meat and resin from its shells."_
+*   **Issue(s):** Wild guar are aggressive, not peaceful.
+*   **Solution(s):** [FMI - Misc](https://www.nexusmods.com/morrowind/mods/47637) makes wild guar peaceful.
+</details>
+
+<details>
+  <summary>Temple attributes :heavy_check_mark:</summary>
+  
+   > _Fellowship of the Temple "Those who follow the Tribunal must have the Personality to lead others and the Willpower to resist the world's temptations."_
+*   **Issue(s):** The Temple's favored attributes are Personality and Intelligence.
+*   **Solution(s):** [FMI - Misc](https://www.nexusmods.com/morrowind/mods/47637) changes the book wording to use "cunning" instead of "Willpower".
+</details>
