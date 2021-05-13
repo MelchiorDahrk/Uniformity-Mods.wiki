@@ -38,11 +38,11 @@
 </details>
 
 <details>
-  <summary>Seyda Neen Grand Pharos lighthouse :x:</summary>
+  <summary>Seyda Neen Grand Pharos lighthouse :heavy_check_mark:</summary>
   
    > _"**The piercing light of the Grand Pharos** at the mouth of the harbor of the port village of Seyda Neen is a beacon to mariners throughout the Inner Sea. Most visitors from the Empire make landfall at the port of Seyda Neen, where they are processed by the Imperial Census and Excise Commission agents of the Coastguard station. The Coastguard cutters docked here control smuggling and piracy on the Inner Sea."_
 *   **Issue(s):** The lighthouse in Seyda Neen is said to be called the Grand Pharos - this name is not used for the cell name. Coastguard Cutters are said to be docked here, but none are.
-*   **Solution(s):** None
+*   **Solution(s):** [The Grand Pharos](https://www.nexusmods.com/morrowind/mods/47938) changes the name of the lighthouse.
 </details>
 
 <details>
