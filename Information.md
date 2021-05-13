@@ -54,14 +54,6 @@
 </details>
 
 <details>
-  <summary>Kagouti hide uses :x:</summary>
-  
-   > _"Kwama cuttle is a tough, waxy substance that comes from **the beak of kwama beasts**. Kwama cuttle has modest magical properties."_
-*   **Information:** From the beak?
-*   **Related Mod(s):** None
-</details>
-
-<details>
   <summary>Kwama beaks :x:</summary>
   
    > _"Kwama cuttle is a tough, waxy substance that comes from **the beak of kwama beasts**. Kwama cuttle has modest magical properties."_
