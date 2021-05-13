@@ -210,7 +210,7 @@
   
    > _"Heavy two-handed hammers were developed in the West to counter the defensive protection of the heavily armored Western knight. The **iron warhammer has a single head with a balancing spike** to penetrate plate armor. The steel warhammer, on the other hand, has two heavy heads, and is designed to batter or knock down an armored opponent."_
 *   **Issue(s):** The iron warhammer does not have a balancing spike.
-*   **Solution(s):** [Iron Warhammer with balancing spike](http://www.nexusmods.com/morrowind/mods/43576/) by Reizeron
+*   **Solution(s):** [Iron Warhammer with balancing spike](http://www.nexusmods.com/morrowind/mods/43576/) by Reizeron. And [the high poly version](https://www.nexusmods.com/morrowind/mods/45939) by Pete.
 </details>
 
 <details>
