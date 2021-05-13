@@ -436,3 +436,19 @@
 *   **Issue(s):** Ajira has 5 restocking copies of Willow Anther and Heather that you can buy from her, and she will accept the ones you've bought from her for the quest. 
 *   **Solution(s):** [FMI - Misc](https://www.nexusmods.com/morrowind/mods/47637) removes these flowers from her inventory.
 </details>
+
+<details>
+  <summary>Wizard's staff :heavy_check_mark:</summary>
+  
+   > _"In order to advance to the rank of %NextPCRank, **you must have a Wizard's Staff.**"_
+*   **Issue(s):** Even though Wizard's Staffs are a requisite for advancing in the guild, the other high ranking members don't have any.
+*   **Solution(s):** [Wizards staff for wizards](https://www.nexusmods.com/morrowind/mods/48302) gives Wizard's Staffs to a few high ranking Mages Guild members.
+</details>
+
+<details>
+  <summary>Telvanni mouth silver staff of peace :heavy_check_mark:</summary>
+  
+   > _"Baladas will be joining the council, and, as we agreed, I will be your patron. **Please accept this Silver Staff of Peace, the traditional patron's gift to his protege.** You are now my Mouth in House Telvanni with all the duties and privileges of that rank." "If I'm your Mouth, you'll be my patron. **You'll need to give me a Silver Staff of Peace.**"_
+*   **Issue(s):** It seems that a Telvanni Mouth's symbol of office is the Silver Staff of Peace. Yet in vanilla, only you get one when you become a Mouth, which you would have to give to Fast Eddie when he becomes your Mouth.
+*   **Solution(s):** [Telvanni Staff for the Telvanni Staff](https://www.nexusmods.com/morrowind/mods/47869) adds a Silver Staff of Peace into the inventory of the six other Telvanni Mouths, including Baladas' Mouth, who only shows up mid-game.
+</details>
