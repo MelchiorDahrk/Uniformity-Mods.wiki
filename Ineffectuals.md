@@ -150,7 +150,7 @@
 </details>
 
 <details>
-  <summary>Suran port :large_orange_diamond:</summary>
+  <summary>Suran port :heavy_check_mark:</summary>
   
    > _"[suran is] a busy port on the north shore of Lake Masobi, in the northwest corner of the Ascadian Isles. You can get there by going east from Pelagiad and around the north side of the Dren Plantation, following the roads east until you reach Suran. You can also take a Silt Strider there from Molag Mar or Vivec."_
 *   **Issue(s):** Suran does not have a busy port. Not a single boat is there.
@@ -170,7 +170,7 @@
   
    > _Summon Ancestral Ghost spell effect tooltip: "Summons an Ancestral Ghost to battle for the caster. It appears six feet in front of the caster and attacks any aggressive entity until the effect ends or the creature is killed. At death, or when the effect ends, the creature disappears. **If summoned in town, guards will attack the caster and summoned creature on sight.**"_
 *   **Issue(s):** All the summoning tooltip descriptions include this statement along with an Xbox loading screen. Yet there are no actual repercussions in game for summoning in public areas.
-*   **Solution(s):** [Kirel's Illegal Summoning](http://mw.modhistory.com/download-90-10361) addresses this omission.
+*   **Solution(s):** [Illegal Summoning](https://www.nexusmods.com/morrowind/mods/47105) and [Kirel's Illegal Summoning](http://mw.modhistory.com/download-90-10361) addresses this omission.
 </details>
 
 <details>
