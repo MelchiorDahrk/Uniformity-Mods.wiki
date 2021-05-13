@@ -334,11 +334,11 @@
 </details>
 
 <details>
-  <summary>Sadrith Mora, Tel Naga treasury :x:</summary>
+  <summary>Sadrith Mora, Tel Naga treasury :heavy_check_mark:</summary>
   
    > _"Fast Eddie offered to bring me **the Ring of Equity from a hidden place in Master Neloth's treasury** if I bring him one of the keys for Tel Naga. Any guard should have a key as should Master Neloth himself."_
 *   **Issue(s):** There is no treasury in Tel Naga.
-*   **Solution(s):** None
+*   **Solution(s):** [The Great Treasury Heist of Tel Naga Tower](https://www.nexusmods.com/morrowind/mods/47710) adds the treasury.
 </details>
 
 <details>
