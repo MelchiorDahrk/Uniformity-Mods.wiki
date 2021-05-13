@@ -102,7 +102,7 @@
 </details>
 
 <details>
-  <summary>Gulakhan gulakyurts :x:</summary>
+  <summary>Shuran Island :x:</summary>
   
    > _"Take this food and drink to Sendas Sathis. He's a hermit who lives on **Shuran Island** between Sheogorad and Vvardenfell. Take a boat to Dagon Fel and then go towards Rotheran. Shuran Island is just west of Rotheran. I will mark this stronghold on your map."_
 *   **Information:** Shuran Island only has one reference in the game! http://www.uesp.net/maps/mwmap/mwmap.shtml?centeron=Sendus+Sathis. Not even scouts refer to it.
