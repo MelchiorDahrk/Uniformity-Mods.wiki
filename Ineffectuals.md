@@ -452,3 +452,11 @@
 *   **Issue(s):** It seems that a Telvanni Mouth's symbol of office is the Silver Staff of Peace. Yet in vanilla, only you get one when you become a Mouth, which you would have to give to Fast Eddie when he becomes your Mouth.
 *   **Solution(s):** [Telvanni Staff for the Telvanni Staff](https://www.nexusmods.com/morrowind/mods/47869) adds a Silver Staff of Peace into the inventory of the six other Telvanni Mouths, including Baladas' Mouth, who only shows up mid-game.
 </details>
+
+<details>
+  <summary>Maar Gan shrine inscribed :heavy_check_mark:</summary>
+  
+   > _"Go to the shrine in Maar Gan. Read the inscription on the rock and imitate Vivec's actions. If you have trouble, speak with the priest. He will assist you."_
+*   **Issue(s):** There is no visible inscription on the rock.
+*   **Solution(s):** [Inscribed Maar Gan Rock](https://www.nexusmods.com/morrowind/mods/49426) adds a visible inscription to the rock.
+</details>
