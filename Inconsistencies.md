@@ -58,7 +58,7 @@
   
    > _"The staple is the **saltrice grain, usually eaten as a cooked porridge** mixed with scuttle (a cheese-like food from giant domesticated beetles). Hackle-lo (a hardy succulent edible leafy green) is a reliable year-round vegetable, eaten cooked or raw, and **bittergreen (a fast-growing slime triggered by rain)** is safe and nourishing when boiled, though highly toxic if eaten raw."_
 *   **Issue(s):** Bittergreen slime is not featured in game, scuttle does not drop from any beetles (Shalk?), saltrice porridge is not available in game.
-*   **Solution(s):** Both saltrice porridge and bittergreen slime are added by [OAAB Integrations](https://www.nexusmods.com/morrowind/mods/49045). Saltrice Porridge is added by [Complete Morrowind](http://mw.modhistory.com/download-37-2912) and [Necessities of Morrowind](http://mw.modhistory.com/download-37-12114)
+*   **Solution(s):** Both saltrice porridge and bittergreen slime are added by [OAAB Integrations](https://www.nexusmods.com/morrowind/mods/49045). Saltrice Porridge is added by [Complete Morrowind](http://mw.modhistory.com/download-37-2912) and [Necessities of Morrowind](http://mw.modhistory.com/download-37-12114). [LDM](https://www.nexusmods.com/morrowind/mods/48273) removes the reference to Bittergreen slime.
 </details>
 
 <details>
@@ -162,7 +162,7 @@
   
    > _"Kreshweed fiber is a resinous fiber with modest magical properties that comes from the coarse grass of the Grazelands and Azura's Coast called kreshweed."_
 *   **Issue(s):** Kreshweed locations are not consistent with this description.
-*   **Solution(s):** [MR Ingredients Dialogue](http://mw.modhistory.com/download-30-15226) and [FMI - Ingredient Locations](https://www.nexusmods.com/morrowind/mods/47324) changes ingredient descriptions to fix location inconsistencies.
+*   **Solution(s):** [MR Ingredients Dialogue](http://mw.modhistory.com/download-30-15226), [FMI - Ingredient Locations](https://www.nexusmods.com/morrowind/mods/47324), and [LDM](https://www.nexusmods.com/morrowind/mods/48273) changes ingredient descriptions to fix location inconsistencies.
 </details>
 
 <details>
