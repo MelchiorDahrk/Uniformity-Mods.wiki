@@ -246,11 +246,11 @@
 </details>
 
 <details>
-  <summary>Smugglers working for Sixth House :x:</summary>
+  <summary>Smugglers working for Sixth House :heavy_check_mark:</summary>
   
    > _"Addhiranirr says that **some smugglers are now working for the Sixth House**, but Addhiranirr couldn't find out what they are smuggling. Addhiranirr thought it was strange that smugglers who usually brag about their smuggling are suddenly being very quiet about what they smuggle for the Sixth House. I wonder what is being smuggled, and why it is such a big secret. I think this is the sort of thing Caius Cosades is looking for."_
 *   **Inference(s):** Could have Sixth House Representatives in some smuggler coves.
-*   **Related Mod(s):** None
+*   **Related Mod(s):** [Sixth House Smugglers](https://www.nexusmods.com/morrowind/mods/47602) adds some 6th House Smugglers to various smuggler caves. [Sixth House Obsidian Weapon](https://www.nexusmods.com/morrowind/mods/47200) adds a Cammona Tong member who sells 6th House weapons. [Ebonheart Underworks](https://www.nexusmods.com/morrowind/mods/47272) deals with Sixth House smugglers.
 </details>
 
 <details>
