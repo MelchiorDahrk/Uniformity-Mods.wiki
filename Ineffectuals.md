@@ -126,9 +126,25 @@
 </details>
 
 <details>
-  <summary>Healer healing services :heavy_check_mark:</summary>
+  <summary>Gravedust looting :heavy_check_mark:</summary>
   
    > _"Gravedust is spirit-affinitive dust **taken from remains buried in consecrated ground.**"_
 *   **Issue(s):** Gravedust cannot be taken from remains buried in consecrated ground such as ash pits, mummies, and urns.
 *   **Solution(s):** [Realistic Ashpits](http://mw.modhistory.com/download-90-11071) adds gravedust as a drop from ash pits. [Srikandi's Alchemy](http://mw.modhistory.com/download-1-12192) adds gravedust to urns.
+</details>
+
+<details>
+  <summary>Healer healing services :heavy_check_mark:</summary>
+  
+   > _"Beneath the Palace of Vivec is the Puzzle Canal, a place of worship and testing for questing heroes hoping to receive Vivec's favor. **Many choice treasures are guarded by Daedric servants in the Puzzle Canal's dark passages.**"_
+*   **Issue(s):** The puzzle canal is not implemented in this way. For one, there is only one Daedric servant.
+*   **Solution(s):** [Puzzle Canal](http://mw.modhistory.com/download-31-2660) and [Puzzly Puzzle Canal](http://morrowind.nexusmods.com/mods/15595/) add puzzles to the Puzzle Canal. Bro, do you even puzzle?
+</details>
+
+<details>
+  <summary>Healer healing services :heavy_check_mark:</summary>
+  
+   > _Ruins of Kemel-Ze, regarding Steam Centurions: "The ice cracked above me. The giant golden king stood before me, the shell of ice falling away, his head swiveling towards me in triumph. Was there no stopping this Dwarven monstrosity?! But then the light faded from his eyes, and his arms dropped to his sides. **The magical frost had worked, cooling its steam-driven energy.**"_
+*   **Issue(s):** It is implied by this book that steam-powered centurions may be severely weak to magical frost.
+*   **Solution(s):** [Corsair's MW Inconsistencies](https://www.nexusmods.com/morrowind/mods/45245/) adds resist frost to Steam Centuriions, specifically; and makes them tougher than before.
 </details>
