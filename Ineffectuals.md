@@ -156,3 +156,35 @@
 *   **Issue(s):** Suran does not have a busy port. Not a single boat is there.
 *   **Solution(s):** [New Suran](http://mw.modhistory.com/download-87-10026) adds a small dock, but still no busy port!
 </details>
+
+<details>
+  <summary>Vivec docks/harbor :heavy_check_mark:</summary>
+  
+   > _Breathing Water, regarding Vivec: "His name was Tharien Winloth, **but in Vivec**, they called him the Tollman. His job, such as it was, was collecting a percentage of the loot from the smugglers **when they came into harbor** to bring to his boss in the Camonna Tong."_
+*   **Issue(s):** Implies that Vivec may have a larger harbor than it really does. One large enough for smugglers to dock unnoticed.
+*   **Solution(s):** [Vivec Expansion](https://www.nexusmods.com/morrowind/mods/571) adds additional areas to Vivec for boats to dock, though no fully fledged harbor. [Redesigned Vivec](http://mw.modhistory.com/download-87-14633) expands the dock area.
+</details>
+
+<details>
+  <summary>Illegal summoning :heavy_check_mark:</summary>
+  
+   > _Summon Ancestral Ghost spell effect tooltip: "Summons an Ancestral Ghost to battle for the caster. It appears six feet in front of the caster and attacks any aggressive entity until the effect ends or the creature is killed. At death, or when the effect ends, the creature disappears. **If summoned in town, guards will attack the caster and summoned creature on sight.**"_
+*   **Issue(s):** All the summoning tooltip descriptions include this statement along with an Xbox loading screen. Yet there are no actual repercussions in game for summoning in public areas.
+*   **Solution(s):** [Kirel's Illegal Summoning](http://mw.modhistory.com/download-90-10361) addresses this omission.
+</details>
+
+<details>
+  <summary>Ashlander economy :x:</summary>
+  
+   > _"**I am a herder. I watch over the tribe's herds of guar and shalk. I butcher the guar and shalk and preserve their meats to feed the tribe. I tan the guar hides, render the shalk resins, and season the shalk shells. Then the tribe's craftsmen take these things and make the things we need for ourselves, and the things we sell to traders and other tribes.**"_
+*   **Issue(s):** This description of Ashlander economy is severely underdeveloped in the game. And there are no shalk shells present in the game.
+*   **Solution(s):** None
+</details>
+
+<details>
+  <summary>Ashlander economy :x:</summary>
+  
+   > _"Ashlander nomadic camps have portable huts of **hides stretched on chitin frames**. These huts can be quickly dismantled and packed atop a guar when moving to new grazing and hunting grounds. The khan's hut is simply a larger, more elaborate version of a family hut."_
+*   **Issue(s):** Ashlander yurts appear to use wooden frames, based on the texture, not chitin. And they are never seen dismantled or moved in the game.
+*   **Solution(s):** None
+</details>
