@@ -420,3 +420,11 @@
 *   **Issue(s):** If an egg mine is blighted, it makes sense for the worker standing outside to be blighted as well.
 *   **Solution(s):** [Blighted Mine Means Blighted Workers](https://www.nexusmods.com/morrowind/mods/33920) addresses this.
 </details>
+
+<details>
+  <summary>Old Blue Fin :heavy_check_mark:</summary>
+  
+   > _"Thank you for asking, %PCName. Normally things are pretty quiet in Ald Velothi, but **Old Blue Fin** is back and up to his old tricks. It's time someone got rid of Old Blue Fin for good."_
+*   **Issue(s):** Old Blue Fin doesn't have a blue fin.
+*   **Solution(s):** [Old Blue Fine](https://www.nexusmods.com/morrowind/mods/49503) addresses this.
+</details>
