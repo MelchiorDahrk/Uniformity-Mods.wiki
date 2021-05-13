@@ -46,11 +46,11 @@
 </details>
 
 <details>
-  <summary>Dunmer martial arts :x:</summary>
+  <summary>Dunmer martial arts :large_orange_diamond:</summary>
   
    > _"**The unarmed, unarmored martial arts traditions of the Marshmerrow, Salt Rice, and Golden Reed societies of the Dissident Priest, patterned on the 'Rain-of-Sand' fighting styles of Elsweyr, are slow to be adopted in the Empire**, associated as they are with the ascetic renunciation of worldly wealth and material goods, and the rigid disciplines and mystical philosophies so alien to the Imperial West."_
 *   **Issue(s):** These Dunmer Martial Arts aren't prominently featured in the game. Also implies that there may be a Golden Reed plant in Morrowind.
-*   **Solution(s):** None
+*   **Solution(s):** [OAAB Golden Reeds](https://www.nexusmods.com/morrowind/mods/49045) adds golden reeds to the coast of the Grazelands.
 </details>
 
 <details>
