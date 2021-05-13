@@ -428,3 +428,11 @@
 *   **Issue(s):** Old Blue Fin doesn't have a blue fin.
 *   **Solution(s):** [Old Blue Fine](https://www.nexusmods.com/morrowind/mods/49503) addresses this.
 </details>
+
+<details>
+  <summary>Ajira's flowers :heavy_check_mark:</summary>
+  
+   > _"Yes, Ajira must study flowers now. Ajira needs samples of Gold Kanet, Stoneflower Petals, **Willow Anther, and Heather**. These can all be found on the shores of Lake Amaya."_
+*   **Issue(s):** Ajira has 5 restocking copies of Willow Anther and Heather that you can buy from her, and she will accept the ones you've bought from her for the quest. 
+*   **Solution(s):** [FMI - Misc](https://www.nexusmods.com/morrowind/mods/47637) removes these flowers from her inventory.
+</details>
