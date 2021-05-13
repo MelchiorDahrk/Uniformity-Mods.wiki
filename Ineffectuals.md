@@ -188,3 +188,43 @@
 *   **Issue(s):** Ashlander yurts appear to use wooden frames, based on the texture, not chitin. And they are never seen dismantled or moved in the game.
 *   **Solution(s):** None
 </details>
+
+<details>
+  <summary>Dunmer village style :x:</summary>
+  
+   > _"The Dunmer village style is the most familiar style in all districts. **Huts are built of local materials, with organic curves and undecorated exteriors inspired by the landscape and the shells of giant native insects**. Villages are dominated by Temple compounds and courtyards in traditional villages, but in newer plantations, the manor houses are the central features."_
+*   **Issue(s):** This may specifically be referring to the Redoran Village style seen in Gnisis (note that most Redoran homes are called Huts). As most other villages seem to consist of the shacks which do not have an organic, natural style.
+*   **Solution(s):** None
+</details>
+
+<details>
+  <summary>Rufinus Alleius, magistrate :heavy_check_mark:</summary>
+  
+   > _"The Duke and the Grand Council members are here. **Rufinus Alleius is the Imperial magistrate**. Cavortius Albuttian is the head of the Imperial Guard, Duke Dren's palace guard. Frald the White, Knight Bachelor of the Imperial Legion, is the head of the Hawkmoth Legion Garrison. Lalatia Varian is the head priest of the castle's Imperial cult shrine. The wealthy Canctunian Ponius is the chief factor and banker of the East Empire Company."_
+*   **Issue(s):** Rufinus Alleius is described and treated as an Imperial Magistrate but he is actually an acrobat class.
+*   **Solution(s):** He is made into a Magistrate by [Antares' Big Mod](http://mw.modhistory.com/download-53-15236)
+</details>
+
+<details>
+  <summary>Heran Ancestral Tomb vs Chance's Folly :x:</summary>
+  
+   > _Chance's Folly, regarding the Heran Ancestral Tomb: "Abruptly the passage ended with a large metal door, secured by a golden lock... As she turned, the door closed between her and the Breton. On her side, it did not resemble a door anymore, but a wall."_
+*   **Issue(s):** The Heran Ancestral Tomb has a few signs which link it to this book, but that door does not match its description at all. And there are no signs of advanced traps like tripwire.
+*   **Solution(s):** None
+</details>
+
+<details>
+  <summary>Ring of the Wind :x:</summary>
+  
+   > _Tamrielic Lore, regarding the Ring of the Wind: "No facts are known about this Ring, but the title and the few rumors lend one to think it grants the wearer added speed._
+*   **Issue(s):** It is implied that the ring should fortify Speed. But it fortifies Agility. But this description is vague and agility could be mistaken for speed by some observers.
+*   **Solution(s):** None
+</details>
+
+<details>
+  <summary>Daedric Crescent outlawed :heavy_check_mark:</summary>
+  
+   > _Tamrielic Lore, regarding the Daedric Crescent: "Probably the most rare **and even outlawed item** of all the great prizes is the Daedric Crescent Blade. The Blade was used by Mehrunes Dagon's Daedric forces in the capture of the Imperial Battlespire. These extremely unique Blades were gathered up and destroyed after the Battlespire was recaptured by the Empire. All but one it seems. Though the Empire believes them all to be destroyed, it is rumored that one still remains in existence, somewhere in Tamriel, though none have ever seen it. The Blade lends it's [sic] wielder the ability to do great damage on an enemy and allows him to paralyze and put heavy wear on his enemy's armor. Quite the prize for any mighty warrior, if it does indeed exist._
+*   **Issue(s):** Implies that the Crescent blade(s) are outlawed by the empire. So, Guards and Imperial Citizens may raise the alarm if they see you using one.
+*   **Solution(s):** [Eclipse of the Crescent Blade](https://www.nexusmods.com/morrowind/mods/47194) makes it so that Imperial Guards will attack you if they see you carrying it.
+</details>
