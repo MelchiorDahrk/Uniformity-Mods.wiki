@@ -238,19 +238,19 @@
 </details>
 
 <details>
-  <summary>Restricted ebony economy :x:</summary>
+  <summary>Restricted ebony economy :heavy_check_mark:</summary>
   
    > _"Raw ebony is one of the most precious substances in the Empire, and most of the continent's deposits are here on Vvardenfell. Raw ebony itself is an extremely hard, durable, black glass-like substance, said to be the crystalized blood of the gods. **Raw ebony is protected by Imperial law, and may not be mined or exported without an Imperial charter. Ebony smuggling is a profitable but dangerous source of illegal wealth on Vvardenfell.**"_
 *   **Issue(s):** Implies that the sale of raw ebony may have restrictions. And yet the player can just grab and sell it as they please.
-*   **Solution(s):** None
+*   **Solution(s):** [FMI - Service Refusal and Contraband](https://www.nexusmods.com/morrowind/mods/47456) restricts sale.
 </details>
 
 <details>
-  <summary>Restricted glass economy :x:</summary>
+  <summary>Restricted glass economy :heavy_check_mark:</summary>
   
    > _"The raw glass deposits here on Vvardenfell are the richest in the world. There's a fortune in raw glass here. It all used to belong to the Temple, **but now it belongs to the Emperor -- or anyone of his cronies he gives a mine charter.**"_
 *   **Issue(s):** Implies that the sale of raw glass may have restrictions. And yet the player can just grab and sell it as they please.
-*   **Solution(s):** None
+*   **Solution(s):** [FMI - Service Refusal and Contraband](https://www.nexusmods.com/morrowind/mods/47456) restricts sale.
 </details>
 
 <details>
@@ -294,11 +294,11 @@
 </details>
 
 <details>
-  <summary>Multiple Ebonheart docks :x:</summary>
+  <summary>Multiple Ebonheart docks :heavy_check_mark:</summary>
   
    > _"I gave Mehra Milo a Divine Intervention scroll. She'll meet me at Holamayan, a Dissident priest monastery, and we'll get the lost prophecies. I'll go to the **East Docks in Ebonheart**, find Blatta Hateria, tell her that Mehra Milo sent me, and that I want to 'go fishing.' She'll bring me to Holamayan by boat. I must speak to Vevrana Aryon, a monk at the dock at Holamayan, about Holamayan's magically hidden entrance."_
 *   **Issue(s):** Implies that Ebonheart may have other docks (West, North, South, etc.)
-*   **Solution(s):** None
+*   **Solution(s):** [Ebonheart Western Docks](https://www.nexusmods.com/morrowind/mods/47607) addresses this.
 </details>
 
 <details>
