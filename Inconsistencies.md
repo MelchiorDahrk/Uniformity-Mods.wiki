@@ -10,7 +10,7 @@
   
    > _"I am a herder. I watch over the tribe's **herds of guar and shalk**. I butcher the guar and shalk and preserve their meats to feed the tribe. I tan the guar hides, render the shalk resins, and season the shalk shells. Then the tribe's craftsmen take these things and make the things we need for ourselves, and the things we sell to traders and other tribes."_
 *   **Issue(s):** Ashlander Guar and Shalk herds are not featured in game
-*   **Solution(s):** [Creatures Version XI](http://morrowind.nexusmods.com/mods/30563/) adds Ashlander Herders to the game
+*   **Solution(s):** [Creatures Version XI](http://morrowind.nexusmods.com/mods/30563/), [The Ashlanders](https://www.nexusmods.com/morrowind/mods/49221), and [Ashlander Herd](https://www.nexusmods.com/morrowind/mods/48720) all add Ashlander Herders to the game
 </details>
 
 <details>
@@ -18,7 +18,7 @@
   
    > _"Also called 'the Smuggler's Coast', the region's secluded coves and islands provide refuge for criminal trade, and the frequent rain and fog hides small boats from **Excise cutters.**"_
 *   **Issue(s):** There are no Excise Cutters in the game
-*   **Solution(s):** [Seyda Neen Extension](http://mw.modhistory.com/download-15-9840) and [Morrowind Rebith](http://www.moddb.com/mods/morrowind-rebirth) include Coastguard cutters at the dock.
+*   **Solution(s):** [Seyda Neen Extension](http://mw.modhistory.com/download-15-9840) and [Morrowind Rebith](http://www.moddb.com/mods/morrowind-rebirth) include Coastguard cutters at the dock. [Tamriel Rebuilt](https://www.nexusmods.com/morrowind/mods/42145) adds Excise cutters to some of the new lands (and there are resources for Cutters included in [Tamriel_Data](https://www.nexusmods.com/morrowind/mods/44537)!
 </details>
 
 <details>
@@ -162,7 +162,7 @@
   
    > _"Kreshweed fiber is a resinous fiber with modest magical properties that comes from the coarse grass of the Grazelands and Azura's Coast called kreshweed."_
 *   **Issue(s):** Kreshweed locations are not consistent with this description.
-*   **Solution(s):** [MR Ingredients Dialogue](http://mw.modhistory.com/download-30-15226) changes ingredient descriptions to fix location inconsistencies.
+*   **Solution(s):** [MR Ingredients Dialogue](http://mw.modhistory.com/download-30-15226) and [FMI - Ingredient Locations](https://www.nexusmods.com/morrowind/mods/47324) changes ingredient descriptions to fix location inconsistencies.
 </details>
 
 <details>
@@ -186,7 +186,7 @@
   
    > _"Green lichen is a hardy primitive plant with modest magical properties **that grows in the Ascadian Isles and Azura's Coast.**"_
 *   **Issue(s):** Green lichen locations are not consistent with this description.
-*   **Solution(s):** [MR Ingredients Dialogue](http://mw.modhistory.com/download-30-15226) changes ingredient descriptions to fix location inconsistencies.
+*   **Solution(s):** [MR Ingredients Dialogue](http://mw.modhistory.com/download-30-15226) and [FMI - Ingredient Locations](https://www.nexusmods.com/morrowind/mods/47324) changes ingredient descriptions to fix location inconsistencies.
 </details>
 
 <details>
@@ -194,7 +194,7 @@
   
    > _"Black anther is a flowering plant **that grows along Azura's Coast.**"_
 *   **Issue(s):** Black Anther locations are not consistent with this description.
-*   **Solution(s):** [MR Ingredients Dialogue](http://mw.modhistory.com/download-30-15226) changes ingredient descriptions to fix location inconsistencies.
+*   **Solution(s):** [MR Ingredients Dialogue](http://mw.modhistory.com/download-30-15226) and [FMI - Ingredient Locations](https://www.nexusmods.com/morrowind/mods/47324) changes ingredient descriptions to fix location inconsistencies.
 </details>
 
 <details>
@@ -290,7 +290,7 @@
   
    > _"Bittergreen is a **red flowering plant** with modest magical properties. **It grows in the Red Mountain region.**"_
 *   **Issue(s):** Bittergreen is not a red plant and/or does not have red flowers. It can also be found in the West Gash and Ashlands regions. It is possible that we see the out of season Bittergreen plant in game (no flowers yet).
-*   **Solution(s):** None
+*   **Solution(s):** [FMI - Ingredient Locations](https://www.nexusmods.com/morrowind/mods/47324) alters the dialogue to state that Bittergreen doesn't bloom anymore.
 </details>
 
 <details>
