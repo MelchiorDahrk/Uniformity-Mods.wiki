@@ -164,3 +164,107 @@
 *   **Issue(s):** Since guars aren't allowed in Vivec, there should really be a stable so that other traders can leave their guars outside instead of just standing around.
 *   **Solution(s):** None
 </details>
+
+<details>
+  <summary>N'Gasta wizard tower on Vvardenfell :x:</summary>
+  
+   > _"Someone thinks the Masque of Clavicus Vile is here on Vvardenfell. Apparently there are many copies of 'N'Gasta! Kvata! Kvakis!' here on Vvardenfell. **N'Gasta was a great Sload necromancer and servant of Clavicus Vile in the Second Era, and he may have had a wizard's tower here.** An agent came to me asking questions about N'Gasta. The agent would not give his name, but I have learned he was in the employ of someone named Sorkvild the Raven."_
+*   **Issue(s):** So N'Gasta may have an old Wizard's Tower on Vvardenfell. Note that she also calls the Dwemer Tower of Sorkvild a "Wizard's Tower".
+*   **Solution(s):** None
+</details>
+
+<details>
+  <summary>Ingredients for enchantment :x:</summary>
+  
+   > _"I have agreed to find the ingredients Volrina Quarra needs. The raw materials are five extravagant sapphire amulets, two portions of void salts, the heart of a daedra, some ectoplasm, a skull, and some vampire dust."_
+*   **Issue(s):** Volrina Quarra asks for these to enchant powerful amulets. Since when were ingredients required to make enchantments? Some sort of ritual?
+*   **Solution(s):** None
+</details>
+
+<details>
+  <summary>Mournhold Players camp :x:</summary>
+  
+   > _"I have agreed to take over the lead part of Clavides in the Mournhold Players' production of ""The Horror of Castle Xyr."" I have been provided with a copy of the script, and have a mere two minutes to memorize my lines before I have to report to Meryn for the play."_
+*   **Issue(s):** The Mournhold Players have no camp. Where do they go when they're finished performing? Maybe this would be addressed in TR?
+*   **Solution(s):** None
+</details>
+
+<details>
+  <summary>Thirsk dock? :x:</summary>
+  
+   > _"I have ordered mead from Skyrim.  It should arrive in a week." "The shipment of mead has arrived from Skyrim.  I can now collect the weekly profits from the sale of mead."_
+*   **Issue(s):** Should Thirsk have a dock? Where does the ship from Skyrim dock to deliver the goods? Fort Frostmoth? I doubt the folks at Thirsk would want to pay Imperial Taxes/Tariffs on their mead. Also, don't they make their own mead? Maybe there should be a bee farm owned by Thirsk down south in the less snowy areas.
+*   **Solution(s):** None
+</details>
+
+<details>
+  <summary>Red Mountain Dwemer Gate Citadels :x:</summary>
+  
+   > _"To defeat Dagoth Ur, Vivec says I must go to Red Mountain to recover the artifact hammer Sunder from **Gate Citadel Vemynal**, then the artifact blade Keening from **Gate Citadel Odrosal**. Then, with these artifacts and Wraithguard, if I destroy the enchantments on the Heart of Lorkhan in Dagoth Ur's citadel, Dagoth Ur will be destroyed, and the Blight ended. Vivec gave me 'The Plan to Defeat Dagoth Ur' to explain the details."_
+*   **Issue(s):** The fact that they are called "Gate Citadels" makes it seem like there should be a wall, with them being the way through the wall. Maybe there used to be a wall and it's mostly in ruins now. And/or buried by eruptions.
+*   **Solution(s):** None
+</details>
+
+<details>
+  <summary>Wrapped moon sugar :x:</summary>
+  
+   > _"Rabinna has told me the ""payment"" owed to Vorar Helas wasn't she herself, but rather what the she was carrying. Apparently, Arinith had forced the slave to swallow a large quantity of **wrapped moon sugar**, and this was what was owed to Vorar Helas."_
+*   **Issue(s):** Rabinna could have a new ingredient on her "Wrapped Moon Sugar".
+*   **Solution(s):** None
+</details>
+
+<details>
+  <summary>Ordinator armor contraband :x:</summary>
+  
+   > _"Where did you get that! The armor you wear is sacred to our Order. You shall be punished with blood!"_
+*   **Issue(s):** Ordinator armor is contraband. If you try selling Indoril armor to a Dunmer (at least in Vivec) they should refuse service saying that you should take the armor to the nearest temple.
+*   **Solution(s):** None
+</details>
+
+<details>
+  <summary>Ordinator armor contraband :x:</summary>
+  
+   > _"Apparently, the Dark Brotherhood does not have a large base of operations here on Vvardenfell, but has a very large contingent in Mournhold. **Due to the Blight, no residents are allowed to travel to the capital city, and all visits are made only by the special order of Duke Dren**."_
+*   **Issue(s):** Asciene Rane transports the player to the mainland without even bothering to check if he/she is diseased. She should cast a spell of cure blight on the player just in case. Or check for papers from the Duke.
+*   **Solution(s):** None
+</details>
+
+<details>
+  <summary>First Era High Elven wizard towers :large_orange_diamond:</summary>
+  
+   > _"The only surviving traces of this tribal culture are **scattered Velothi towers** and Ashlander nomads on Vvardenfell Island. The original **First Era High Elven wizard towers** along the coasts of Tamriel are also abandoned about this time."_
+*   **Issue(s):** Since Velothi Towers are treated as separate from High Elven wizard towers, perhaps the wizard towers should have different architecture.
+*   **Solution(s):** [OAAB Tel Mora](https://www.nexusmods.com/morrowind/mods/46177) adds the ruins of a tower underneath the town as referenced in the [Before The Ages of Man](https://en.uesp.net/wiki/Oblivion:Before_the_Ages_of_Man) book from TES4.
+</details>
+
+<details>
+  <summary>Deadly belladonna :heavy_check_mark:</summary>
+  
+   > _"You have already brought me the ripened belladonna berries, %PCName.  I must add them to the brew, yes.  **Did you know that belladonna is also referred to as deadly nightshade?  When properly prepared, it is one of the deadliest posions in existence!**  He he he he he he he he he he he he he he!" "The Rite of the Wolf Giver requires one bunch of ripened belladonna berries.  Unripened berries won't do, I'm afraid.  You can find ripened belladonna berries on belladonna plants that grow near Solstheim's burial barrows, for they thrive on death.  The Spriggan creatures have also been known to possess them, on occassion.  When you have one bunch of ripened belladonna berries, return it to me."_
+*   **Issue(s):** Maybe the ripened version should have a poison effect. or both.
+*   **Solution(s):** [Belladonna - Unique and Deadly](https://www.nexusmods.com/morrowind/mods/47046) by PoodleSandwich
+</details>
+
+<details>
+  <summary>Smugglers working for Sixth House :x:</summary>
+  
+   > _"Addhiranirr says that **some smugglers are now working for the Sixth House**, but Addhiranirr couldn't find out what they are smuggling. Addhiranirr thought it was strange that smugglers who usually brag about their smuggling are suddenly being very quiet about what they smuggle for the Sixth House. I wonder what is being smuggled, and why it is such a big secret. I think this is the sort of thing Caius Cosades is looking for."_
+*   **Issue(s):** Could have Sixth House Representatives in some smuggler coves.
+*   **Solution(s):** None
+</details>
+
+<details>
+  <summary>Failing armor/weapon repair :x:</summary>
+  
+   > _"Nothing to it. Just get yourself an armorer's hammer and start banging away. Anyone can do it. Of course, anyone can do it really badly, too. It does help to have a little skill. But if you got plenty of time, and a lot of coin for hammers, you can teach yourself. Actually, **unless you're a professional armsman, you probably should pay an armorer to keep your weapons in good repair.**"_
+*   **Issue(s):** Attempting to repair armor, and failing, may actually damage or destroy the armor.
+*   **Solution(s):** None
+</details>
+
+<details>
+  <summary>Ash storm corpses :x:</summary>
+  
+   > _"Near the altar is Vivec's Ash Mask. In the Days of Fire when Dagoth Ur first crept back into Red Mountain and awakened it, Vivec led refugees here as they fled the ash and blight. Weary, they rested here a while. When Vivec awoke, he **found himself and all his followers encased in casts of grey ash. Frozen like a sleeping statue and unable to free himself or help his people, Vivec was filled with despair. Vivec's tears weakened his ash cast. He tore the ash from his perished followers, breathed life into their lungs**, and cured them of the blight. This is Vivec's heroism -- his tender heart provides strength when his might fails."_
+*   **Issue(s):** Could find creatures and people who faltered in an ash storm and were encased in ash. Lootable.
+*   **Solution(s):** None
+</details>
