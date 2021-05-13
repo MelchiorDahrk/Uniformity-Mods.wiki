@@ -70,9 +70,65 @@
 </details>
 
 <details>
-  <summary>Netch are variously colored :heavy_check_mark:</summary>
+  <summary>Scrib shells :heavy_check_mark:</summary>
   
    > _"Scribs are little baby kwama. We shuck the shells, crush the flesh into a jelly. Doesn't taste bad. And filling. Takes a while getting used to the texture, though."_
 *   **Issue(s):** Scribs have their shells shucked to get to the meat; so there could be empty scrib shells laying around egg miner camps - or Scrib Shell Fragments could be a drop.
 *   **Solution(s):** Scrib Shells are added by [OAAB Integrations](https://www.nexusmods.com/morrowind/mods/49045) and [Creatures Version XI](http://morrowind.nexusmods.com/mods/30563/)
+</details>
+
+<details>
+  <summary>Scout guide travel services :heavy_check_mark:</summary>
+  
+   > _"I'm a scout. I know places, people, plants, paths, wind, and weather. I **serve as guide for travelers and traders, or work as advance guard and pathfinder for expeditions**. I know the geography of Vvardenfell, and the various geographic regions. My best defense is stealth, sneaking past trouble, but I can fight bow or blade, in various armor styles, when the job requires it."_
+*   **Issue(s):** Scouts claim to guide travelers, but will only point out directions on a map, they do not serve as guides.
+*   **Solution(s):** [Antares' Big Mod](http://mw.modhistory.com/download-53-15236) gives Scouts travel (guiding) services.
+</details>
+
+<details>
+  <summary>Valuable scrap metal :heavy_check_mark:</summary>
+  
+   > _"The frost centurion is an enchanted animated artifact of Dwemer creation. Constructed in the form of an armored warrior, they are aggressive and dangerous. **Scrap metal collected from Dwemer artifacts is rare and precious, and prized both by collectors of antiquities and students of metals and enchantments.**"_
+*   **Issue(s):** Scrap metal has a very low value, even to intellectuals. A dime-a-dozen as it were.
+*   **Solution(s):** [Corsair's MW Inconsistencies](https://www.nexusmods.com/morrowind/mods/45245/) makes scrap metal worth 200 but weigh 50. [Half11's "Rarer Scrap Metal"](https://www.nexusmods.com/morrowind/mods/47068) makes scrap metal somewhat rarer.
+</details>
+
+<details>
+  <summary>Hostile Ordinators :heavy_check_mark:</summary>
+  
+   > _"I'm sorry. I understand. Then we have nothing further to discuss at this time. I will not apologize for the Temple's actions against you, or against the Dissident Priests. But I do believe it is time for such hostilities to stop. **I regret that, at present, the Ordinators are not completely under my control, so I cannot guarantee that you will not be harmed**. But if you change your mind, and are willing to meet with Vivec, please return to me at any time." "The Ashlanders have a prophecy that one day a reincarnation of the legendary hero Nerevar will unite the Dunmer against the invaders and restore the ancient Dark Elven nation. But the Tribunal Temple says this is a false and profane superstition, **and the Ordinators deal mercilessly with those who profess such beliefs.**"_
+*   **Issue(s):** It is implied that the ordinators will be hostile towards the player after they proclaim to be the Nerevarine.
+*   **Solution(s):** [Antares' Big Mod](http://mw.modhistory.com/download-53-15236) makes Ordinators attack the player on sight after they proclaim to be the Nerevarine.
+</details>
+
+<details>
+  <summary>Healer healing services :heavy_check_mark:</summary>
+  
+   > _"You look ravaged. **Maybe you should see a healer.** ;PCHealthPercent<=75" "Not so close! I don't want to catch what you've got. And you've got a blight disease. You're a danger to everyone. You must find an Imperial cult altar or a Temple shrine, **or see a healer or apothecary, and get yourself cured**. Otherwise, no one is going to talk to you."_
+*   **Issue(s):** It is implied that Healers offer healing and curative services, which they do not.
+*   **Solution(s):** The [Healers](http://mw.modhistory.com/download-64-8613) mod makes healers offer healing services. Healing.esp (part of [ManaUser's Mini Mods](http://webpages.charter.net/manauser/morrowind/#minimods) collection) makes them offer health/attribute restoring and disease curing services.
+</details>
+
+<details>
+  <summary>Guar betting :x:</summary>
+  
+   > _"Someone said that Ienas Sarandas lost his patrimony **betting on the guar**, and sold every piece of the family silverware to pay his debts."_
+*   **Issue(s):** You can't see others betting or bet on guar yourself in the game. Or this might just be an idiom for doing something foolish.
+*   **Solution(s):** None
+</details>
+
+<details>
+  <summary>Harvest's End pageant :x:</summary>
+  
+   > _"For our **coming Harvest's End pageant**, we need a red shirt with a black vest. Please visit clothiers and ask if they would donate such a shirt and vest to the cult. The combination of shirt and vest is what they call a 'common shirt.' When you have the red shirt with a black vest, return and deliver them to me."_
+*   **Issue(s):** The pageant never takes place!
+*   **Solution(s):** None
+</details>
+
+<details>
+  <summary>Healer healing services :heavy_check_mark:</summary>
+  
+   > _"Gravedust is spirit-affinitive dust **taken from remains buried in consecrated ground.**"_
+*   **Issue(s):** Gravedust cannot be taken from remains buried in consecrated ground such as ash pits, mummies, and urns.
+*   **Solution(s):** [Realistic Ashpits](http://mw.modhistory.com/download-90-11071) adds gravedust as a drop from ash pits. [Srikandi's Alchemy](http://mw.modhistory.com/download-1-12192) adds gravedust to urns.
 </details>
