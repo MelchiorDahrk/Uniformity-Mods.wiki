@@ -224,7 +224,119 @@
 <details>
   <summary>Daedric Crescent outlawed :heavy_check_mark:</summary>
   
-   > _Tamrielic Lore, regarding the Daedric Crescent: "Probably the most rare **and even outlawed item** of all the great prizes is the Daedric Crescent Blade. The Blade was used by Mehrunes Dagon's Daedric forces in the capture of the Imperial Battlespire. These extremely unique Blades were gathered up and destroyed after the Battlespire was recaptured by the Empire. All but one it seems. Though the Empire believes them all to be destroyed, it is rumored that one still remains in existence, somewhere in Tamriel, though none have ever seen it. The Blade lends it's [sic] wielder the ability to do great damage on an enemy and allows him to paralyze and put heavy wear on his enemy's armor. Quite the prize for any mighty warrior, if it does indeed exist._
+   > _Tamrielic Lore, regarding the Daedric Crescent: "Probably the most rare **and even outlawed item** of all the great prizes is the Daedric Crescent Blade. The Blade was used by Mehrunes Dagon's Daedric forces in the capture of the Imperial Battlespire. These extremely unique Blades were gathered up and destroyed after the Battlespire was recaptured by the Empire. All but one it seems. Though the Empire believes them all to be destroyed, it is rumored that one still remains in existence, somewhere in Tamriel, though none have ever seen it. The Blade lends it's [sic] wielder the ability to do great damage on an enemy and allows him to paralyze and put heavy wear on his enemy's armor. Quite the prize for any mighty warrior, if it does indeed exist."_
 *   **Issue(s):** Implies that the Crescent blade(s) are outlawed by the empire. So, Guards and Imperial Citizens may raise the alarm if they see you using one.
 *   **Solution(s):** [Eclipse of the Crescent Blade](https://www.nexusmods.com/morrowind/mods/47194) makes it so that Imperial Guards will attack you if they see you carrying it.
+</details>
+
+<details>
+  <summary>Plague wolf and yellow tick disease :x:</summary>
+  
+   > _"Yellow tick is a mild common disease affecting a victim's strength and mobility. Symptoms include dark, bruise-like swelling, sensitive to touch. **It may be contracted from the least kagouti.**"_
+*   **Issue(s):** Yellow Tick can also be contracted from the Plague Wolf. The Plague Wolf could perhaps use its own unique disease.
+*   **Solution(s):** None
+</details>
+
+<details>
+  <summary>Restricted ebony economy :x:</summary>
+  
+   > _"Raw ebony is one of the most precious substances in the Empire, and most of the continent's deposits are here on Vvardenfell. Raw ebony itself is an extremely hard, durable, black glass-like substance, said to be the crystalized blood of the gods. **Raw ebony is protected by Imperial law, and may not be mined or exported without an Imperial charter. Ebony smuggling is a profitable but dangerous source of illegal wealth on Vvardenfell.**"_
+*   **Issue(s):** Implies that the sale of raw ebony may have restrictions. And yet the player can just grab and sell it as they please.
+*   **Solution(s):** None
+</details>
+
+<details>
+  <summary>Restricted glass economy :x:</summary>
+  
+   > _"The raw glass deposits here on Vvardenfell are the richest in the world. There's a fortune in raw glass here. It all used to belong to the Temple, **but now it belongs to the Emperor -- or anyone of his cronies he gives a mine charter.**"_
+*   **Issue(s):** Implies that the sale of raw glass may have restrictions. And yet the player can just grab and sell it as they please.
+*   **Solution(s):** None
+</details>
+
+<details>
+  <summary>Restricted dwemer economy :heavy_check_mark:</summary>
+  
+   > _"Weapons, armor, housewares, coins, and other items of Dwemer design are often found in Dwemer ruins. They are prized by historians and antiquarians, and very valuable. **The Emperor, however, has declared all newly discovered Dwemer artifacts to be possessions of the Crown, and forbids their trade or sale.** Now smuggling Dwemer artifacts is treason, but smugglers will still risk execution for such a profitable crime." "Yes, buying and selling Dwarven artifacts without an Imperial charter is illegal. **But I've never heard of anyone pinched for it.**"_
+*   **Issue(s):** It's stated that buying and selling dwemer artifacts is illegal and yet the Little Advice given by many NPCs implies that the Empire is lax on their prosecution of the crime.
+*   **Solution(s):** [Dwemer Contraband](http://mw.modhistory.com/download-80-13085), [Illegal Dwemer Trading](http://mw.modhistory.com/download-26-2147), and [Nog's Contraband](http://mw.modhistory.com/download-35-13482) all attempt to address this issues in different ways.
+</details>
+
+<details>
+  <summary>Almsivi Intervention to the altar :heavy_check_mark:</summary>
+  
+   > _Almsivi Intervention spell effect tooltip: "The subject of this effect is transported instantaneously **to the altar** of the nearest shrine or edifice of the Tribunal Temple."_
+*   **Issue(s):** You are actually transported outside of the nearest shrine or edifice. Not to the altar. And not all altars are included. This means that players will not be able to instantly heal themselves after transportation.
+*   **Solution(s):** [Intervention Improved](http://www.nexusmods.com/morrowind/mods/43267/) adds markers to locations which lacked them before and makes you appear directly in front of the altar instead of outside the building. [Lurlock's Intervention Plus](http://mw.modhistory.com/download-95-5684) adds markers to locations which lacked them before but does not address the at-the-altar issue.
+</details>
+
+<details>
+  <summary>Divine Intervention to the altar :heavy_check_mark:</summary>
+  
+   > _Divine Intervention spell effect tooltip: "Transports the subject of this effect instantaneously **to the altar** of the nearest shrine of the Imperial Cult."_
+*   **Issue(s):** You are actually transported outside of the nearest shrine of the Imperial Cult. Not to the altar. And not all altars are included. This means that players will not be able to instantly heal themselves after transportation.
+*   **Solution(s):** [Intervention Improved](http://www.nexusmods.com/morrowind/mods/43267/) adds markers to locations which lacked them before and makes you appear directly in front of the altar instead of outside the building. [Lurlock's Intervention Plus](http://mw.modhistory.com/download-95-5684) adds markers to locations which lacked them before but does not address the at-the-altar issue.
+</details>
+
+<details>
+  <summary>Dwemer constructs with souls :heavy_check_mark:</summary>
+  
+   > _Detect Animal spell effect tooltip: "Allows the caster of this effect to detect **any entity animated by a spirit**; said entities appear on the map as red-circle symbols. This effect includes **all classes of monsters** (creatures, undead, Daedra, **Dwemer constructs**). Humanoids are NOT detected by this spell. The magnitude is the range in feet from the caster that animals are detected."_
+*   **Issue(s):** States that Dwemer constructs are animated by a spirit. Implies that they may drop soul gems.
+*   **Solution(s):** [Dwemer Soul Gems](http://morrowind.nexusmods.com/mods/42472/) adds soul gems as a drop from Dwemer Centurions.
+</details>
+
+<details>
+  <summary>Morningstars :heavy_check_mark:</summary>
+  
+   > _"Let me tell you about the weapon types most common in Morrowind. Short blades include the dagger, tanto, shortsword, and wakizashi. Long blades include the broadsword, saber, longsword, katana, claymore, and dai-katana. Blunt weapons include the club, staff, mace, **morningstar**, and warhammer. Axes include the war axe and battle axe. Spears include spears and halberds. Marksman weapons include short bow, long bow, crossbow, throwing star, and throwing knife. Bows shoot arrows; crossbows shoot bolts."_
+*   **Issue(s):** Morningstars are not featured in Morrowind. At least in name.
+*   **Solution(s):** [Morningstars](https://www.nexusmods.com/morrowind/mods/43432/) by Turelek adds several varieties of morningstar weapons to the game.
+</details>
+
+<details>
+  <summary>Multiple Ebonheart docks :x:</summary>
+  
+   > _"I gave Mehra Milo a Divine Intervention scroll. She'll meet me at Holamayan, a Dissident priest monastery, and we'll get the lost prophecies. I'll go to the **East Docks in Ebonheart**, find Blatta Hateria, tell her that Mehra Milo sent me, and that I want to 'go fishing.' She'll bring me to Holamayan by boat. I must speak to Vevrana Aryon, a monk at the dock at Holamayan, about Holamayan's magically hidden entrance."_
+*   **Issue(s):** Implies that Ebonheart may have other docks (West, North, South, etc.)
+*   **Solution(s):** None
+</details>
+
+<details>
+  <summary>Shuran Island :x:</summary>
+  
+   > _"Take this food and drink to Sendas Sathis. He's a hermit who lives on **Shuran Island** between Sheogorad and Vvardenfell. Take a boat to Dagon Fel and then go towards Rotheran. Shuran Island is just west of Rotheran. I will mark this stronghold on your map."_
+*   **Issue(s):** Shuran Island is only referred to this one time. You'd think that scouts would be able to direct you there.
+*   **Solution(s):** None
+</details>
+
+<details>
+  <summary>Market Canton in Vivec :x:</summary>
+  
+   > _"I spoke with Miun-Gei and asked for contact in the Dark Brotherhood. Miun-Gei told me to speak with Tsrazami, a Khajiit who is also in the **Market Canton**. I should report her name to the Grandmaster."_
+*   **Issue(s):** The Foreign Quarter is very infrequently referred to as the Market Canton. You'd think that the topic for the Foreign Quarter would state that it has an alternate name, to help visitors. Or maybe Market Canton is the official name since foreigners are allowed all over Vivec now.
+*   **Solution(s):** None
+</details>
+
+<details>
+  <summary>Gnisis docks :x:</summary>
+  
+   > _"Mansilamat Vabdas died recently in the eggmine. He is survived by his wife who now owns a parcel of land we could use for another dock. Talk to the Widow Vabdas and get the deed to her land. Don't take ""no"" for an answer. Get me that land deed."_
+*   **Issue(s):** Even if you steal the land deed, no dock is ever built.
+*   **Solution(s):** None
+</details>
+
+<details>
+  <summary>Redoran Master helm :heavy_check_mark:</summary>
+  
+   > _"Aengoth the Jeweler asked me to bring him a **Redoran Master Helm. Many of the Redoran councilors have one**, but Aengoth knows of one in Arobar Manor."_
+*   **Issue(s):** Only Arobar and Llethri have the helms; 2/6 does not constitute "many".
+*   **Solution(s):** [More Redoran Master Helms](https://www.nexusmods.com/morrowind/mods/47600) adds 2 more helms to councilor manors.
+</details>
+
+<details>
+  <summary>Gnisis docks :x:</summary>
+  
+   > _"After I pressed him, Benunius Agrudilius yielded and gave me a bottle of Cyrodilic brandy for the **fundraising dinner at Fort Moonmoth.**"_
+*   **Issue(s):** The fundraising dinner never takes place!
+*   **Solution(s):** None
 </details>
