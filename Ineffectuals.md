@@ -134,7 +134,7 @@
 </details>
 
 <details>
-  <summary>Healer healing services :heavy_check_mark:</summary>
+  <summary>Puzzle canal with treasures :large_orange_diamond:</summary>
   
    > _"Beneath the Palace of Vivec is the Puzzle Canal, a place of worship and testing for questing heroes hoping to receive Vivec's favor. **Many choice treasures are guarded by Daedric servants in the Puzzle Canal's dark passages.**"_
 *   **Issue(s):** The puzzle canal is not implemented in this way. For one, there is only one Daedric servant.
@@ -142,9 +142,17 @@
 </details>
 
 <details>
-  <summary>Healer healing services :heavy_check_mark:</summary>
+  <summary>Centurion frost weakness :heavy_check_mark:</summary>
   
    > _Ruins of Kemel-Ze, regarding Steam Centurions: "The ice cracked above me. The giant golden king stood before me, the shell of ice falling away, his head swiveling towards me in triumph. Was there no stopping this Dwarven monstrosity?! But then the light faded from his eyes, and his arms dropped to his sides. **The magical frost had worked, cooling its steam-driven energy.**"_
 *   **Issue(s):** It is implied by this book that steam-powered centurions may be severely weak to magical frost.
-*   **Solution(s):** [Corsair's MW Inconsistencies](https://www.nexusmods.com/morrowind/mods/45245/) adds resist frost to Steam Centuriions, specifically; and makes them tougher than before.
+*   **Solution(s):** [Corsair's MW Inconsistencies](https://www.nexusmods.com/morrowind/mods/45245/) adds weakness to frost to Steam Centuriions, specifically; and makes them tougher than before.
+</details>
+
+<details>
+  <summary>Suran port :large_orange_diamond:</summary>
+  
+   > _"[suran is] a busy port on the north shore of Lake Masobi, in the northwest corner of the Ascadian Isles. You can get there by going east from Pelagiad and around the north side of the Dren Plantation, following the roads east until you reach Suran. You can also take a Silt Strider there from Molag Mar or Vivec."_
+*   **Issue(s):** Suran does not have a busy port. Not a single boat is there.
+*   **Solution(s):** [New Suran](http://mw.modhistory.com/download-87-10026) adds a small dock, but still no busy port!
 </details>
