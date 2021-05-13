@@ -214,11 +214,11 @@
 </details>
 
 <details>
-  <summary>Ordinator armor contraband :x:</summary>
+  <summary>Ordinator armor contraband :heavy_check_mark:</summary>
   
    > _"Where did you get that! The armor you wear is sacred to our Order. You shall be punished with blood!"_
 *   **Inference(s):** Ordinator armor is contraband. If you try selling Indoril armor to a Dunmer (at least in Vivec) they should refuse service saying that you should take the armor to the nearest temple.
-*   **Related Mod(s):** None
+*   **Related Mod(s):** [FMI - Service Refusal and Contraband](https://www.nexusmods.com/morrowind/mods/47456) addresses this issue.
 </details>
 
 <details>
