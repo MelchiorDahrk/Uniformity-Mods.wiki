@@ -106,7 +106,7 @@
   
    > _"You look ravaged. **Maybe you should see a healer.** ;PCHealthPercent<=75" "Not so close! I don't want to catch what you've got. And you've got a blight disease. You're a danger to everyone. You must find an Imperial cult altar or a Temple shrine, **or see a healer or apothecary, and get yourself cured**. Otherwise, no one is going to talk to you."_
 *   **Issue(s):** It is implied that Healers offer healing and curative services, which they do not.
-*   **Solution(s):** The [Healers](http://mw.modhistory.com/download-64-8613) mod makes healers offer healing services. Healing.esp (part of [ManaUser's Mini Mods](http://webpages.charter.net/manauser/morrowind/#minimods) collection) makes them offer health/attribute restoring and disease curing services.
+*   **Solution(s):** [Healers](http://mw.modhistory.com/download-64-8613) and [Religions Elaborated](https://www.nexusmods.com/morrowind/mods/47843) makes healers offer healing services. Healing.esp (part of [ManaUser's Mini Mods](http://webpages.charter.net/manauser/morrowind/#minimods) collection) makes them offer health/attribute restoring and disease curing services.
 </details>
 
 <details>
