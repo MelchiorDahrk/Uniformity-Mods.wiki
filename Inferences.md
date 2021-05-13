@@ -50,7 +50,7 @@
   
    > _"**One of the Dark Brotherhood's bases is in Assernerairan**, which is beneath St. Olms Canton here in Vivec City. I must honorably execute the leader, Durus Marius, and report back to Grandmaster Eno Hlaalu." "**The Dark Brotherhood in Vvardenfell keep their headquarters in the ruins of Ald Sotha**, which is northeast of Vivec City. I must go there and honorably execute the local Night Mother of the Dark Brotherhood, Severa Magia."_
 *   **Inference(s):** These guys could use DB equipment.
-*   **Related Mod(s):** [Severa Magia DB fix](https://www.nexusmods.com/morrowind/mods/45647) updates Ald Sotha to have more Dark Brotherhood things in it.
+*   **Related Mod(s):** [Severa Magia DB fix](https://www.nexusmods.com/morrowind/mods/45647) updates Ald Sotha to have more Dark Brotherhood things in it. [What is something that can be perceived with one of your senses of life - Something edgy related to death my brother](https://www.nexusmods.com/morrowind/mods/47598) adds Dark Brotherhood armor to the Vvardenfell members.
 </details>
 
 <details>
