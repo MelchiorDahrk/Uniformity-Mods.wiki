@@ -430,6 +430,14 @@
 </details>
 
 <details>
+  <summary>Netch and serpiginous dementia disease :heavy_check_mark:</summary>
+  
+   > _"Serpiginous dementia is a serious common disease affecting the victim's mind and behavior. Symptoms include hallucinations and an itchy and unsightly scaly skin condition resembling snake scales. It may be contracted from the bull netch and betty netch."_
+*   **Issue(s):** This disease is not carried by the Bull and Betty Netch.
+*   **Solution(s):** [Corsair's MW Inconsistencies](https://www.nexusmods.com/morrowind/mods/45245/) adds the disease to netch.
+</details>
+
+<details>
   <summary>Nix-hound purple feeding spikes and rogue nix-hound :large_orange_diamond:</summary>
   
    > _"Two smaller but dangerous predators of Vvardenfell are the nix-hound and the rat. Cave rats are found everywhere, often in close proximities to their slightly larger relative, the cave rat and the rust rat. The nix-hound is a rangy quadruped **with long, purple feeding spikes**. Its cousin, the **rogue nix-hound**, is larger and much more dangerous."_
