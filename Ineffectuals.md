@@ -282,7 +282,7 @@
   
    > _Detect Animal spell effect tooltip: "Allows the caster of this effect to detect **any entity animated by a spirit**; said entities appear on the map as red-circle symbols. This effect includes **all classes of monsters** (creatures, undead, Daedra, **Dwemer constructs**). Humanoids are NOT detected by this spell. The magnitude is the range in feet from the caster that animals are detected."_
 *   **Issue(s):** States that Dwemer constructs are animated by a spirit. Implies that they may drop soul gems.
-*   **Solution(s):** [Dwemer Soul Gems](http://morrowind.nexusmods.com/mods/42472/) adds soul gems as a drop from Dwemer Centurions.
+*   **Solution(s):** [Dwemer Soul Gems](https://www.nexusmods.com/morrowind/mods/42472) adds soul gems as a drop from Dwemer Centurions.
 </details>
 
 <details>
