@@ -204,3 +204,11 @@
 *   **Information:** People who hunt dreugh are called dreughers.
 *   **Related Mod(s):** None
 </details>
+
+<details>
+  <summary>Reeve :x:</summary>
+  
+   > _"Odral Helvi at the Governor's Hall is the town reeve of Caldera."_
+*   **Information:** Only place that the title "reeve" is used in the game.
+*   **Related Mod(s):** None
+</details>
