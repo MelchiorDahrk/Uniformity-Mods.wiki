@@ -200,7 +200,7 @@
 <details>
   <summary>Dreughers :x:</summary>
   
-   > _"So Old Blue Fin is finally dead. The **Dreughers **here in town asked me to give you this Dreugh wax if you got rid of Old Blue fin."_
+   > _"So Old Blue Fin is finally dead. The **Dreughers** here in town asked me to give you this Dreugh wax if you got rid of Old Blue fin."_
 *   **Information:** People who hunt dreugh are called dreughers.
 *   **Related Mod(s):** None
 </details>
