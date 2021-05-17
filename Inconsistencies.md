@@ -545,6 +545,6 @@
   <summary>Shenk's Shovel :x:</summary>
   
    > _"Shenk's Shovel, **the tradehouse** by the South Gate, has beds, food, **and sundries**. " "Good day. I'm Shenk, publican of the Shenk's Shovel here in Caldera. We rent beds, **and I have a limited selection of goods for barter**. If you're new here, I can also tell you where to look for other services, or a specific place nearby. If you're looking  for someone in particular, I may be able to help._
-*   **Issue(s):** Shenk does not sell misc items and has no appearance of being a tradehouse.
+*   **Issue(s):** Shenk does not sell misc items and Shenk's Shovel has no appearance of being a tradehouse.
 *   **Solution(s):** None
 </details>
