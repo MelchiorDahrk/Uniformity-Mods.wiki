@@ -118,11 +118,11 @@
 </details>
 
 <details>
-  <summary>Harvest's End pageant :x:</summary>
+  <summary>Harvest's End pageant :heavy_check_mark:</summary>
   
    > _"For our **coming Harvest's End pageant**, we need a red shirt with a black vest. Please visit clothiers and ask if they would donate such a shirt and vest to the cult. The combination of shirt and vest is what they call a 'common shirt.' When you have the red shirt with a black vest, return and deliver them to me."_
 *   **Issue(s):** The pageant never takes place!
-*   **Solution(s):** None
+*   **Solution(s):** [Harvest's End Festival](https://www.nexusmods.com/morrowind/mods/49834) by Gavrilo93
 </details>
 
 <details>
@@ -326,11 +326,11 @@
 </details>
 
 <details>
-  <summary>Fundraising dinner at Fort Moonmoth :x:</summary>
+  <summary>Fundraising dinner at Fort Moonmoth :heavy_check_mark:</summary>
   
    > _"After I pressed him, Benunius Agrudilius yielded and gave me a bottle of Cyrodilic brandy for the **fundraising dinner at Fort Moonmoth.**"_
 *   **Issue(s):** The fundraising dinner never takes place!
-*   **Solution(s):** None
+*   **Solution(s):** [Fort Moonmoth Fundraiser Dinner](https://www.nexusmods.com/morrowind/mods/49837) by Gavrilo93
 </details>
 
 <details>
