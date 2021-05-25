@@ -226,7 +226,7 @@
   
    > _"I hear that the Balmora magistrate, **Nolus Atrius**, is on the take. But he has important friends who can protect him. The Legion Champion, Larrius Varro, over at Fort Moonmoth, has sworn an oath to stop corruption. But it's not clear how he can deal with the situation."_
 *   **Issue(s):** Nolus Atrius is not in the game.
-*   **Solution(s):** Added by [THE Morrowind NPC Makeover](http://mw.modhistory.com/download-64-12453) and [TriangleTooth's Missing Characters](https://www.nexusmods.com/morrowind/mods/46234). [Clear Your Name](https://www.nexusmods.com/morrowind/mods/43786/) adds Nolus with an office to Fort Moonmoth.
+*   **Solution(s):** Added by [THE Morrowind NPC Makeover](http://mw.modhistory.com/download-64-12453) and [TriangleTooth's Missing Characters](https://www.nexusmods.com/morrowind/mods/46234).
 </details>
 
 <details>
