@@ -290,7 +290,7 @@
   
    > _"Let me tell you about the weapon types most common in Morrowind. Short blades include the dagger, tanto, shortsword, and wakizashi. Long blades include the broadsword, saber, longsword, katana, claymore, and dai-katana. Blunt weapons include the club, staff, mace, **morningstar**, and warhammer. Axes include the war axe and battle axe. Spears include spears and halberds. Marksman weapons include short bow, long bow, crossbow, throwing star, and throwing knife. Bows shoot arrows; crossbows shoot bolts."_
 *   **Issue(s):** Morningstars are not featured in Morrowind. At least in name.
-*   **Solution(s):** [Morningstars](https://www.nexusmods.com/morrowind/mods/43432/) by Turelek adds several varieties of morningstar weapons to the game.
+*   **Solution(s):** [Lord's Mail and Morningstars](https://www.nexusmods.com/morrowind/mods/49878) renames a few maces to morningstars. [Morningstars](https://www.nexusmods.com/morrowind/mods/43432/) by Turelek adds several varieties of morningstar weapons to the game.
 </details>
 
 <details>
