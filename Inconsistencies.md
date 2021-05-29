@@ -346,7 +346,7 @@
   
    > _Tamrielic Lore, regarding the Lord's Mail: "Sometimes called the Armor of Morihaus or the gift of Kynareth, this is an ancient cuirass of unsurpassable quality. **It grants the wearer power to absorb health**, resist the effects of spells, and cure oneself of poison when used. It is said that whenever Kynareth deigns the wearer unworthy, the Lord's Mail will be taken away and hidden for the next chosen one._
 *   **Issue(s):** The cuirass does not give the ability to absorb health.
-*   **Solution(s):** [Corsair's MW Inconsistencies](https://www.nexusmods.com/morrowind/mods/45245/) adds restore health to the enchantment.
+*   **Solution(s):** [Lord's Mail and Morningstars](https://www.nexusmods.com/morrowind/mods/49878) adds an absorb health ability to the cuirass. [Corsair's MW Inconsistencies](https://www.nexusmods.com/morrowind/mods/45245/) adds restore health to the enchantment.
 </details>
 
 <details>
