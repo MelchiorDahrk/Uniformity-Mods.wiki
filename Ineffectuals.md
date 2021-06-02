@@ -460,3 +460,12 @@
 *   **Issue(s):** There is no visible inscription on the rock.
 *   **Solution(s):** [Inscribed Maar Gan Rock](https://www.nexusmods.com/morrowind/mods/49426) adds a visible inscription to the rock.
 </details>
+
+<details>
+  <summary>Mandas manor :heavy_check_mark:</summary>
+  
+   > _"Take the locket to him so that he will know that I am safe. Since our manor was destroyed by Corprus monsters, I do not know where my
+father is staying. His old friend Athyn Sarethi in Ald'ruhn should know."_
+*   **Issue(s):** Mandas manor (or its ruins) are not featured in the game.
+*   **Solution(s):** [Mandas Manor](https://www.nexusmods.com/morrowind/mods/49911) adds a mostly intact version of the manor to Ald'ruhn.
+</details>
