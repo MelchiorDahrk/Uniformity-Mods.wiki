@@ -242,7 +242,7 @@
   
    > _"Raw ebony is one of the most precious substances in the Empire, and most of the continent's deposits are here on Vvardenfell. Raw ebony itself is an extremely hard, durable, black glass-like substance, said to be the crystalized blood of the gods. **Raw ebony is protected by Imperial law, and may not be mined or exported without an Imperial charter. Ebony smuggling is a profitable but dangerous source of illegal wealth on Vvardenfell.**"_
 *   **Issue(s):** Implies that the sale of raw ebony may have restrictions. And yet the player can just grab and sell it as they please.
-*   **Solution(s):** [FMI - Service Refusal and Contraband](https://www.nexusmods.com/morrowind/mods/47456) restricts sale.
+*   **Solution(s):** [FMI - Service Refusal and Contraband](https://www.nexusmods.com/morrowind/mods/47456) & [Lore-friendly Trade Restrictions](https://www.nexusmods.com/morrowind/mods/50112) restricts sale.
 </details>
 
 <details>
@@ -250,7 +250,7 @@
   
    > _"The raw glass deposits here on Vvardenfell are the richest in the world. There's a fortune in raw glass here. It all used to belong to the Temple, **but now it belongs to the Emperor -- or anyone of his cronies he gives a mine charter.**"_
 *   **Issue(s):** Implies that the sale of raw glass may have restrictions. And yet the player can just grab and sell it as they please.
-*   **Solution(s):** [FMI - Service Refusal and Contraband](https://www.nexusmods.com/morrowind/mods/47456) restricts sale.
+*   **Solution(s):** [FMI - Service Refusal and Contraband](https://www.nexusmods.com/morrowind/mods/47456) & [Lore-friendly Trade Restrictions](https://www.nexusmods.com/morrowind/mods/50112) restricts sale.
 </details>
 
 <details>
@@ -258,7 +258,7 @@
   
    > _"Weapons, armor, housewares, coins, and other items of Dwemer design are often found in Dwemer ruins. They are prized by historians and antiquarians, and very valuable. **The Emperor, however, has declared all newly discovered Dwemer artifacts to be possessions of the Crown, and forbids their trade or sale.** Now smuggling Dwemer artifacts is treason, but smugglers will still risk execution for such a profitable crime." "Yes, buying and selling Dwarven artifacts without an Imperial charter is illegal. **But I've never heard of anyone pinched for it.**"_
 *   **Issue(s):** It's stated that buying and selling dwemer artifacts is illegal and yet the Little Advice given by many NPCs implies that the Empire is lax on their prosecution of the crime.
-*   **Solution(s):** [Dwemer Contraband](http://mw.modhistory.com/download-80-13085), [Illegal Dwemer Trading](http://mw.modhistory.com/download-26-2147), and [Nog's Contraband](http://mw.modhistory.com/download-35-13482) all attempt to address this issues in different ways.
+*   **Solution(s):** [Dwemer Contraband](http://mw.modhistory.com/download-80-13085), [Illegal Dwemer Trading](http://mw.modhistory.com/download-26-2147), [Lore-friendly Trade Restrictions](https://www.nexusmods.com/morrowind/mods/50112), and [Nog's Contraband](http://mw.modhistory.com/download-35-13482) all attempt to address this issues in different ways.
 </details>
 
 <details>
