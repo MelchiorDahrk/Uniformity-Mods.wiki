@@ -268,3 +268,27 @@
 *   **Inference(s):** Could find creatures and people who faltered in an ash storm and were encased in ash. Lootable.
 *   **Related Mod(s):** None
 </details>
+
+<details>
+  <summary>Smith trading :heavy_check_mark:</summary>
+  
+   > _"I am a smith. **I make, sell, and repair weapons and armor.** I can tell you about the basic armor styles and weapon types. I can also tell you how to take care of worn weapons and worn armor, and sell you the armorer tools you need. I also repair weapons and armor, for a fee."_
+*   **Inference(s):** Smiths do not mention actually buying armor or weapons. Only that they make and sell them. Can infer that they do not need to buy them when they're a craftsman (leave it to traders to barter).
+*   **Related Mod(s):** [Lore-friendly Trade Restrictions](https://www.nexusmods.com/morrowind/mods/50112) makes it so that smiths do not buy weapons or armor.
+</details>
+
+<details>
+  <summary>Alchemist trading :heavy_check_mark:</summary>
+  
+   > _"﻿I'm an alchemist. Alchemy is the process of refining and preserving the magical properties hidden in natural and supernatural ingredients. **I sell potions.** I also sell the various kinds of apparatus alchemists need to make potions, and buy and sell ingredients."_
+*   **Inference(s):** Alchemists do not mention actually buying potions. Only that they make and sell them. Can infer that they do not need to buy them when they're a craftsman (leave it to traders to barter).
+*   **Related Mod(s):** [Lore-friendly Trade Restrictions](https://www.nexusmods.com/morrowind/mods/50112) makes it so that alchemists do not buy potions - just ingredients.
+</details>
+
+<details>
+  <summary>Enchanter trading :heavy_check_mark:</summary>
+  
+   > _"﻿I am an enchanter. I enchant things, and sell them. I have scrolls, which are cheap, but only work once, and enchanted items, which work over and over again, but which are NOT cheap. I also make my enchanter's lab available to those who want to enchant items, but who can't afford the expense of building and maintaining a lab. I charge for the service, of course, but you must provide the items, soul gems, and magic effects. **I also buy and sell enchanted weapons, enchanted armor, and enchanted clothing.**"_
+*   **Inference(s):** Enchanters only mention buying enchanted goods. Can infer that they do not buy unenchanted goods.
+*   **Related Mod(s):** [Lore-friendly Trade Restrictions](https://www.nexusmods.com/morrowind/mods/50112) makes it so that enchanters do not buy unenchanted items.
+</details>
