@@ -544,7 +544,15 @@
 <details>
   <summary>Shenk's Shovel :x:</summary>
   
-   > _"Shenk's Shovel, **the tradehouse** by the South Gate, has beds, food, **and sundries**. " "Good day. I'm Shenk, publican of the Shenk's Shovel here in Caldera. We rent beds, **and I have a limited selection of goods for barter**. If you're new here, I can also tell you where to look for other services, or a specific place nearby. If you're looking  for someone in particular, I may be able to help._
+   > _"Shenk's Shovel, **the tradehouse** by the South Gate, has beds, food, **and sundries**. " "Good day. I'm Shenk, publican of the Shenk's Shovel here in Caldera. We rent beds, **and I have a limited selection of goods for barter**. If you're new here, I can also tell you where to look for other services, or a specific place nearby. If you're looking  for someone in particular, I may be able to help."_
 *   **Issue(s):** Shenk does not sell misc items and Shenk's Shovel has no appearance of being a tradehouse.
 *   **Solution(s):** None
+</details>
+
+<details>
+  <summary>Daedric ruin color :heavy_check_mark:</summary>
+  
+   > _"How do you recognize a Daedric shrine? Well, they've got long, funny names, like Ashurnibibi or Zaintiraris. Some are well-known sites, like Ald Sotha and Bal Fell. And stone and architecture is unmistakable. Big, **dark, grey-green stone ruins**, funny angles, funny markings and patterns on the stone. Weird oval crooked doors. And inside, all funny angles."_
+*   **Issue(s):** Daedric ruins are not grey-green in color.
+*   **Solution(s):** [Little-secret-inspired Daedric Ruins](https://www.nexusmods.com/morrowind/mods/51528) retextures the daedric ruins with a more greenish color.
 </details>
