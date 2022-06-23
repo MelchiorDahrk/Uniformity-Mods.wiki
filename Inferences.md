@@ -292,3 +292,12 @@
 *   **Inference(s):** Enchanters only mention buying enchanted goods. Can infer that they do not buy unenchanted goods.
 *   **Related Mod(s):** [Lore-friendly Trade Restrictions](https://www.nexusmods.com/morrowind/mods/50112) makes it so that enchanters do not buy unenchanted items.
 </details>
+
+<details>
+  <summary>Saint Balyna :heavy_check_mark:</summary>
+  
+   > _"﻿Please take the **holy implements** of the Temple's greatest vampire hunters. When you are ready, the elder vampire Raxle Berne hides from the light in the Dwemer ruin of Galom Daeus. I will mark Uvirith's Grave on your map. From there go south until you reach a river of lava. Follow that river to the west until it ends. Galom Daeus lies ahead of you across another pool of lava."_
+   > _"﻿I see you have brought me a unit of netch leather. Here are several potions, and a little present -- **a belt of Balyna's Soothing Balm. Saint Balyna is one of Mara's patron saints**, and her dedicated service to the Nine Divines and their followers is a model for us all."_
+*   **Inference(s):** The Imperial Cult claims Saint Balyna as one of Mara's patron saints, and yet the Tribunal Temple claims that the belt with her name is a "holy implement" of their faith. Making it appear that both religions claim the saint as their own.
+*   **Related Mod(s):** [FMI - Alice's Package](https://www.nexusmods.com/morrowind/mods/48003) makes it so the temple quest no longer gives you the belt.
+</details>
