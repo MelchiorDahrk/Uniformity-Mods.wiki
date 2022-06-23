@@ -301,3 +301,12 @@
 *   **Inference(s):** The Imperial Cult claims Saint Balyna as one of Mara's patron saints, and yet the Tribunal Temple claims that the belt with her name is a "holy implement" of their faith. Making it appear that both religions claim the saint as their own.
 *   **Related Mod(s):** [FMI - Alice's Package](https://www.nexusmods.com/morrowind/mods/48003) makes it so the temple quest no longer gives you the belt.
 </details>
+
+<details>
+  <summary>Sarandas family home :heavy_check_mark:</summary>
+  
+   > _"I decided to give **my parent's house** to the Temple. While I'm studying to be a priest, I will be serving here as a teacher, or doing anything else Almsivi requires. I'm sure my parents would be proud. And I feel so much better, now that I'm free of the guilt and shame of my former follies."_
+   > _"The young fellow's family has lived in Ald'ruhn a long time. His parents died recently and left him their house and estate. But Ienas has fallen in with a fast crowd. I believe he's taken to drinking expensive liquor and has incurred some gambling debts. He's a charming lad, everyone likes him, but he's not very sensible, and **suddenly becoming rich** seems to have made him an irresponsible fool."_
+*   **Inference(s):** It's implied that Ienas' parents were wealthy and yet the home they leave him is relatively small.
+*   **Related Mod(s):** [Sarandas Family Hearth](https://www.nexusmods.com/morrowind/mods/48056) expands the house.
+</details>
