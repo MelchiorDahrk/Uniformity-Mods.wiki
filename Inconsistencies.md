@@ -556,3 +556,11 @@
 *   **Issue(s):** Daedric ruins are not grey-green in color.
 *   **Solution(s):** [Little-secret-inspired Daedric Ruins](https://www.nexusmods.com/morrowind/mods/51528) retextures the daedric ruins with a more greenish color.
 </details>
+
+<details>
+  <summary>Sixth House reference books :heavy_check_mark:</summary>
+  
+   > _"Here's a list of cheap books; all of them will tell you something about the Sixth House and how it ended: 'The War Of The First Council,' 'Saint Nerevar,' 'Nerevar Moon-And-Star,' and 'The Real Nerevar.' Try the bookseller **Dorisa Darvel over in the Commercial District. She'll have at least some of these titles.**"_
+*   **Issue(s):** Dorisa Darvel doesn't have any of these books for sale.
+*   **Solution(s):** [FMI - Alice's Package](https://www.nexusmods.com/morrowind/mods/48003) gives the books to Dorisa Darvel.
+</details>
