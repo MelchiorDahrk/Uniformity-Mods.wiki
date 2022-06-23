@@ -469,3 +469,11 @@ father is staying. His old friend Athyn Sarethi in Ald'ruhn should know."_
 *   **Issue(s):** Mandas manor (or its ruins) are not featured in the game.
 *   **Solution(s):** [Mandas Manor](https://www.nexusmods.com/morrowind/mods/49911) adds a mostly intact version of the manor to Ald'ruhn.
 </details>
+
+<details>
+  <summary>Scroll of Fiercely Roasting :heavy_check_mark:</summary>
+  
+   > _"%Rank %PCName, the healer Urjorad is overdue and presumed dead. He went to the Daedric shrine of Ashalmimilkala with **a powerful artifact called the Scroll of Fiercely Roasting.**"_
+*   **Issue(s):** You can buy ten of those scrolls from Hlendrisa Seleth at Tel Uvirith, in spite of its artifact status, as if it was an ordinary scroll.
+*   **Solution(s):** [FMI - Alice's Package](https://www.nexusmods.com/morrowind/mods/48003) makes the scroll a unique item by removing them from Hlendrisa.
+</details>
