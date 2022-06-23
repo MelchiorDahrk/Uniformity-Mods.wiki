@@ -74,7 +74,7 @@
   
    > _"Undead creatures encountered on Vvardenfell include ghosts like the ancestor ghost, **guardian ancestor, wraith,** dwarven ghost, **dwarven guardian, and dwarven wraith**. A fleshy revenant is called a bonewalker, and includes the bonewalker and the greater bonewalker. Fleshless revenants include skeletons, skeleton archers, skeleton warriors, skeleton champions, and bonelords. Vampires, profane undead creatures, have been hunted almost to extinction."_
 *   **Issue(s):** Guardian Ancestors, Wraiths, Dwarven Guardians, and Dwarven Wraiths are not featured in game.
-*   **Solution(s):** Wraiths were added by [The Undead](https://www.nexusmods.com/morrowind/mods/43030) and [Morrowind Comes Alive](https://www.nexusmods.com/morrowind/mods/6006)
+*   **Solution(s):** Wraiths were added by [The Undead](https://www.nexusmods.com/morrowind/mods/43030), [Morrowind Comes Alive](https://www.nexusmods.com/morrowind/mods/6006), [Vanilla friendly creatures and undeads expansion](https://www.nexusmods.com/morrowind/mods/48818
 </details>
 
 <details>
@@ -106,7 +106,7 @@
   
    > _"Three creatures are commonly encountered in Vvardenfell's coastal and water environments. The mudcrab, and its larger cousins the **king mudcrab and mudcrab titan**, are large but unaggressive. Slaughterfish are small but very aggressive, and the larger varieties, the **blind slaughterfish and the electric slaughterfish**, are quite dangerous. But the most dangerous water creature is the large and powerful dreugh and the **dreugh man o'war**."_
 *   **Issue(s):** King Mudcrabs, Mudcrab Titans, Blind Slaughterfish, Electric Slaughterfish, and Dreugh Man o'Wars are not featured in the game.
-*   **Solution(s):** [R-Zero's Creatorium Part 1 - Water and Shores](http://www.nexusmods.com/morrowind/mods/43496/) adds King Mudcrab, Mudcrab Titan, Blind Slaughterfish, Electric Slaughterfish, Dreugh Man O' War, and Land Dreugh. Blind and Electric Slaughterfish are added by [Under Red Mountain](http://mw.modhistory.com/download-99-7129); Elder Mudcrabs are added by [Morrowind Advanced](http://mw.modhistory.com/download-13-1693) (not quite the same, but pretty close, and the mod is made by a developer...); Electric Slaughterfish are added by [Electric Slaughterfish](http://morrowind.nexusmods.com/mods/42306/)
+*   **Solution(s):** [R-Zero's Creatorium Part 1 - Water and Shores](http://www.nexusmods.com/morrowind/mods/43496/) adds King Mudcrab, Mudcrab Titan, Blind Slaughterfish, Electric Slaughterfish, Dreugh Man O' War, and Land Dreugh. Blind and Electric Slaughterfish are added by [Under Red Mountain](http://mw.modhistory.com/download-99-7129); Elder Mudcrabs are added by [Morrowind Advanced](http://mw.modhistory.com/download-13-1693) (not quite the same, but pretty close, and the mod is made by a developer...); Electric Slaughterfish are added by [Electric Slaughterfish](http://morrowind.nexusmods.com/mods/42306/); Land dreugh and blind slaughterfish are added by [OAAB Leveled Creatures](https://www.nexusmods.com/morrowind/mods/49045); Land dreugh are added by [Vanilla friendly creatures and undeads expansion](https://www.nexusmods.com/morrowind/mods/48818).
 </details>
 
 <details>
