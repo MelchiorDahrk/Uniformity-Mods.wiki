@@ -554,7 +554,7 @@
   
    > _"How do you recognize a Daedric shrine? Well, they've got long, funny names, like Ashurnibibi or Zaintiraris. Some are well-known sites, like Ald Sotha and Bal Fell. And stone and architecture is unmistakable. Big, **dark, grey-green stone ruins**, funny angles, funny markings and patterns on the stone. Weird oval crooked doors. And inside, all funny angles."_
 *   **Issue(s):** Daedric ruins are not grey-green in color.
-*   **Solution(s):** [Little-secret-inspired Daedric Ruins](https://www.nexusmods.com/morrowind/mods/51528) retextures the daedric ruins with a more greenish color.
+*   **Solution(s):** [Patch for Purists](https://www.nexusmods.com/morrowind/mods/45096) changes the text to say "grey-red"; [Little-secret-inspired Daedric Ruins](https://www.nexusmods.com/morrowind/mods/51528) retextures the daedric ruins with a more greenish color.
 </details>
 
 <details>
