@@ -564,3 +564,11 @@
 *   **Issue(s):** Dorisa Darvel doesn't have any of these books for sale.
 *   **Solution(s):** [FMI - Alice's Package](https://www.nexusmods.com/morrowind/mods/48003) gives the books to Dorisa Darvel.
 </details>
+
+<details>
+  <summary>West Gash guar herders :heavy_check_mark:</summary>
+  
+   > _"You helped me with the Mudcrabs, %PCName. Maybe you could help me with these bandits. **They've hit me and two other guar herders near here.** I watched them last time and they left almost due south with one of my prize guar. I think they're hiding out in an old cave south of here."_
+*   **Issue(s):** There is only one other guar herder in the West Gash: [Sjorvar Horse-Mouth](https://en.uesp.net/wiki/Morrowind:Sjorvar_Horse-Mouth%27s_House)
+*   **Solution(s):** [West Gash Guar Herders](https://www.nexusmods.com/morrowind/mods/52483) adds not just one, but two more guar herders to the West Gash and gives them dialogue related to the stolen guars.
+</details>
