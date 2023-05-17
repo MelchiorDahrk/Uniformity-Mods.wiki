@@ -70,11 +70,11 @@
 </details>
 
 <details>
-  <summary>Mount Kand, Mount of Fear :x:</summary>
+  <summary>Mount Kand, Mount of Fear :heavy_check_mark:</summary>
   
    > _"Kaye says that Lalatia Varian, our oracle, she has seen the Silver Staff of Shaming in a dream. She says it lies in the land of burning rock, under the shadow of the Mountain of Fear. Kaye says that **an old name for Mount Kand is Mountain of Fear**. The oracle believes the staff will be found either east or west of the mountain, in the shadow of the rising or setting sun. I have a Detect Enchantment ring to help find the staff."_
 *   **Information:** Could Kand mean Fear?
-*   **Related Mod(s):** None
+*   **Related Mod(s):** Mount Kand is given an overhaul inspired by its old name in [The Mountain of Fear](https://www.nexusmods.com/morrowind/mods/52859)
 </details>
 
 <details>
