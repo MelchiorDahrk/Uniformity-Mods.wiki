@@ -158,11 +158,11 @@
 </details>
 
 <details>
-  <summary>Vivec guar stable :x:</summary>
+  <summary>Vivec guar stable :heavy_check_mark:</summary>
   
    > _"We've gotten near Vivec, and Teris has told me that the **Rollie isn't allowed to enter the city proper**. He'll have to wait outside while we continue on."_
 *   **Inference(s):** Since guars aren't allowed in Vivec, there should really be a stable so that other traders can leave their guars outside instead of just standing around.
-*   **Related Mod(s):** None
+*   **Related Mod(s):** [Guar Stables of Vivec](https://www.nexusmods.com/morrowind/mods/50118) addresses this.
 </details>
 
 <details>
