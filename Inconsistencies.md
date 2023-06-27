@@ -322,7 +322,7 @@
   
    > _"I reported to Tienius Delitian that Trels Varis had given me his word that he would not discuss King Helseth in 'The Common Tongue'. Tienius Delitian was very pleased with my service. He gave me 3000 gold to cover my expenses and a **'King's Oath' blade -- exactly like those used by the Royal Guard**. Only those sworn to the king's service and tested by great trials may use them. They bear deadly curses that kill thieves and traitors."_
 *   **Issue(s):** The Royal Guard don't actually use these weapons.
-*   **Solution(s):** [King's Oath Fix](http://www.nexusmods.com/morrowind/mods/43284/) adds King's Oath blades to Helseth's personal guards
+*   **Solution(s):** [King's Oath Fix](http://www.nexusmods.com/morrowind/mods/43284/) adds King's Oath blades to Helseth's personal guards. [King's Oath for the Royal Guard](https://www.nexusmods.com/morrowind/mods/53120/) does the same thing.
 </details>
 
 <details>
