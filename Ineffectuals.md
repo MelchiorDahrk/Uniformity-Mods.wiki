@@ -477,3 +477,12 @@ father is staying. His old friend Athyn Sarethi in Ald'ruhn should know."_
 *   **Issue(s):** You can buy ten of those scrolls from Hlendrisa Seleth at Tel Uvirith, in spite of its artifact status, as if it was an ordinary scroll.
 *   **Solution(s):** [FMI - Alice's Package](https://www.nexusmods.com/morrowind/mods/48003) makes the scroll a unique item by removing them from Hlendrisa.
 </details>
+
+<details>
+  <summary>Edd "Fast Eddie" Theman's Mages Guild membership :heavy_check_mark:</summary>
+  
+   > _"Edd Theman, also 'Fast Eddie', also 'Eddie the Rat', is a rare commodity, a former Telvanni wizard who has gone Imperial and **joined the Mages Guild**. A colorful but unreliable character, but he is an invaluable source of inside information on Great House Telvanni. He has a small house here in Balmora."_
+*   **Issue(s):** Despite what is said, Eddie's mages guild membership never comes up in game.
+*   **Solution(s):** [Fast Eddie fix](https://www.nexusmods.com/morrowind/mods/53156) adds some dialogue regarding his membership of both House Telvanni and the mages guild.
+
+</details>
